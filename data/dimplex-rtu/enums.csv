@@ -81,66 +81,66 @@ Holding,Parallelverschiebung,,38,19,
 Holding,Raumfreigabe 50-79 BMS,,0,Keine Raumfreigabe,
 Holding,Raumfreigabe 50-79 BMS,,1,Heizen (Kühlen gesperrt),
 Holding,Raumfreigabe 50-79 BMS,,3,Heizen und Kühlen,
-Holding,Sensorfehler,,0,Kein Fehler,
-Holding,Sensorfehler,,1,Außenfühler,R1
-Holding,Sensorfehler,,2,Rücklauffühler,R2
-Holding,Sensorfehler,,3,Warmwasserfühler,R3
-Holding,Sensorfehler,,4,Codierung,R7
-Holding,Sensorfehler,,5,Vorlauffühler,R9
-Holding,Sensorfehler,,6,2.Heizkreisfühler,R5
-Holding,Sensorfehler,,7,3.Heizkreisfühler,R13
-Holding,Sensorfehler,,8,Regenerativfühler,R13
-Holding,Sensorfehler,,9,Raumfühler 1,
-Holding,Sensorfehler,,10,Raumfühler 2,
-Holding,Sensorfehler,,11,Fühler Wärmequellenaustritt,R6
-Holding,Sensorfehler,,12,Fühler Wärmequelleneintritt,R24
-Holding,Sensorfehler,,14,Kollektorfühler,R23
-Holding,Sensorfehler,,15,Niederdrucksensor,R25
-Holding,Sensorfehler,,16,Hochdrucksensor,R26
-Holding,Sensorfehler,,17,Raumfeuchte 1,
-Holding,Sensorfehler,,18,Raumfeuchte 2,
-Holding,Sensorfehler,,19,Fühler Frostschutz-Kälte,
-Holding,Sensorfehler,,20,Heißgas,
-Holding,Sensorfehler,,21,Rücklauffühler,R2.1
-Holding,Sensorfehler,,22,Schwimmbadfühler,R20
-Holding,Sensorfehler,,23,Vorlauffühler Kühlen Passiv,R11
-Holding,Sensorfehler,,24,Rücklauffühler Kühlen Passiv,R4
-Holding,Sensorfehler,,26,Fühler Solarspeicher,R22
-Holding,Sensorfehler,,28,Anforderungsfühler Heizen,R2.2
-Holding,Sensorfehler,,29,RTM Econ,
-Holding,Sensorfehler,,30,Anforderungsfühler Kühlen,R39
+Holding,Sensorfehler,L,0,Kein Fehler,
+Holding,Sensorfehler,L,1,Außenfühler,R1
+Holding,Sensorfehler,L,2,Rücklauffühler,R2
+Holding,Sensorfehler,L,3,Warmwasserfühler,R3
+Holding,Sensorfehler,L,4,Codierung,R7
+Holding,Sensorfehler,L,5,Vorlauffühler,R9
+Holding,Sensorfehler,L,6,2.Heizkreisfühler,R5
+Holding,Sensorfehler,L,7,3.Heizkreisfühler,R13
+Holding,Sensorfehler,L,8,Regenerativfühler,R13
+Holding,Sensorfehler,L,9,Raumfühler 1,
+Holding,Sensorfehler,L,10,Raumfühler 2,
+Holding,Sensorfehler,L,11,Fühler Wärmequellenaustritt,R6
+Holding,Sensorfehler,L,12,Fühler Wärmequelleneintritt,R24
+Holding,Sensorfehler,L,14,Kollektorfühler,R23
+Holding,Sensorfehler,L,15,Niederdrucksensor,R25
+Holding,Sensorfehler,L,16,Hochdrucksensor,R26
+Holding,Sensorfehler,L,17,Raumfeuchte 1,
+Holding,Sensorfehler,L,18,Raumfeuchte 2,
+Holding,Sensorfehler,L,19,Fühler Frostschutz-Kälte,
+Holding,Sensorfehler,L,20,Heißgas,
+Holding,Sensorfehler,L,21,Rücklauffühler,R2.1
+Holding,Sensorfehler,L,22,Schwimmbadfühler,R20
+Holding,Sensorfehler,L,23,Vorlauffühler Kühlen Passiv,R11
+Holding,Sensorfehler,L,24,Rücklauffühler Kühlen Passiv,R4
+Holding,Sensorfehler,L,26,Fühler Solarspeicher,R22
+Holding,Sensorfehler,L,28,Anforderungsfühler Heizen,R2.2
+Holding,Sensorfehler,L,29,RTM Econ,
+Holding,Sensorfehler,L,30,Anforderungsfühler Kühlen,R39
 Holding,Smart Grid,,0,Hardwareeingang,
 Holding,Smart Grid,,10,Zustand gelb,
 Holding,Smart Grid,,11,Zustand grün,
 Holding,Smart Grid,,12,Zustand rot,
 Holding,Smart Grid,,13,Zustand dunkelgrün,
-Holding,Software Version,,0,-,
-Holding,Software Version,,1,A,
-Holding,Software Version,,2,B,
-Holding,Software Version,,3,C,
-Holding,Software Version,,4,D,
-Holding,Software Version,,5,E,
-Holding,Software Version,,6,F,
-Holding,Software Version,,7,G,
-Holding,Software Version,,8,H,
-Holding,Software Version,,9,I,
-Holding,Software Version,,10,J,
-Holding,Software Version,,11,K,
-Holding,Software Version,,12,L,
-Holding,Software Version,,13,M,
-Holding,Software Version,,14,N,
-Holding,Software Version,,15,O,
-Holding,Software Version,,16,P,
-Holding,Software Version,,17,Q,
-Holding,Software Version,,18,R,
-Holding,Software Version,,19,S,
-Holding,Software Version,,20,T,
-Holding,Software Version,,21,U,
-Holding,Software Version,,22,V,
-Holding,Software Version,,23,W,
-Holding,Software Version,,24,X,
-Holding,Software Version,,25,Y,
-Holding,Software Version,,26,Z,
+Holding,Software Version,M,0,-,
+Holding,Software Version,M,1,A,
+Holding,Software Version,M,2,B,
+Holding,Software Version,M,3,C,
+Holding,Software Version,M,4,D,
+Holding,Software Version,M,5,E,
+Holding,Software Version,M,6,F,
+Holding,Software Version,M,7,G,
+Holding,Software Version,M,8,H,
+Holding,Software Version,M,9,I,
+Holding,Software Version,M,10,J,
+Holding,Software Version,M,11,K,
+Holding,Software Version,M,12,L,
+Holding,Software Version,M,13,M,
+Holding,Software Version,M,14,N,
+Holding,Software Version,M,15,O,
+Holding,Software Version,M,16,P,
+Holding,Software Version,M,17,Q,
+Holding,Software Version,M,18,R,
+Holding,Software Version,M,19,S,
+Holding,Software Version,M,20,T,
+Holding,Software Version,M,21,U,
+Holding,Software Version,M,22,V,
+Holding,Software Version,M,23,W,
+Holding,Software Version,M,24,X,
+Holding,Software Version,M,25,Y,
+Holding,Software Version,M,26,Z,
 Holding,Sperre Extern,,0,Hardwareeingang,
 Holding,Sperre Extern,,10,Sperre nicht aktiv,
 Holding,Sperre Extern,,11,Sperre aktiv,
@@ -281,13 +281,13 @@ Holding,Störmeldungen,H,17,Hochdruck,
 Holding,Störmeldungen,H,19,Heissgasthermostat,
 Holding,Störmeldungen,H,20,Einsatzgrenze Kühlung,
 Holding,Störmeldungen,H,23,Temperatur Differenz,
-Holding,Wochentag,,1,Montag,
-Holding,Wochentag,,2,Dienstag,
-Holding,Wochentag,,3,Mittwoch,
-Holding,Wochentag,,4,Donnerstag,
-Holding,Wochentag,,5,Freitag,
-Holding,Wochentag,,6,Samstag,
-Holding,Wochentag,,7,Sonntag,
+Holding,Wochentag,J,1,Montag,
+Holding,Wochentag,J,2,Dienstag,
+Holding,Wochentag,J,3,Mittwoch,
+Holding,Wochentag,J,4,Donnerstag,
+Holding,Wochentag,J,5,Freitag,
+Holding,Wochentag,J,6,Samstag,
+Holding,Wochentag,J,7,Sonntag,
 Holding,Zeitauswahl,,0,Ja,
 Holding,Zeitauswahl,,1,Nein,
 Holding,Zeitauswahl,,2,Zeit 1,
