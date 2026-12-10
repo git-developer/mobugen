@@ -664,6 +664,7 @@ homeassistant:
       friendly_name: Freigabe Zirkulationspumpe
 mqtt:
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_external_heater_e10_2_waermeerzeuger
       device:
         identifiers:
           - law14itr
@@ -672,13 +673,13 @@ mqtt:
       json_attributes_template: '{"device":"external-heater","part":"E10"}'
       json_attributes_topic: heatpump/ausgaenge/external-heater/e10/2-waermeerzeuger
       name: 2.Wärmeerzeuger
-      default_entity_id: heatpump_ausgaenge_external_heater_e10_2_waermeerzeuger
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/external-heater/e10/2-waermeerzeuger/state
       unique_id: heatpump_ausgaenge_external_heater_e10_2_waermeerzeuger
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_zeitprogramm_zeitfunktion_aktiv_zeit_1
       device:
         identifiers:
           - law14itr
@@ -687,13 +688,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/aktiv-zeit-1
       name: Aktiv Zeit 1
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_aktiv_zeit_1
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/zeitprogramm/zeitfunktion/aktiv-zeit-1/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_aktiv_zeit_1
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_zeitprogramm_zeitfunktion_aktiv_zeit_2
       device:
         identifiers:
           - law14itr
@@ -702,13 +703,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/aktiv-zeit-2
       name: Aktiv Zeit 2
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_aktiv_zeit_2
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/zeitprogramm/zeitfunktion/aktiv-zeit-2/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_aktiv_zeit_2
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_eingaenge_evu_sperre
       device:
         identifiers:
           - law14itr
@@ -717,13 +718,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/eingaenge/evu-sperre
       name: EVU-Sperre
-      default_entity_id: heatpump_eingaenge_evu_sperre
       payload_off: 1
       payload_on: 0
       state_topic: heatpump/eingaenge/evu-sperre/state
       unique_id: heatpump_eingaenge_evu_sperre
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_tapwater_flange_e9_flanschheizung
       device:
         identifiers:
           - law14itr
@@ -732,7 +733,6 @@ mqtt:
       json_attributes_template: '{"device":"flange","domain":"tapwater","part":"E9"}'
       json_attributes_topic: heatpump/ausgaenge/tapwater/flange/e9/flanschheizung
       name: Flanschheizung
-      default_entity_id: heatpump_ausgaenge_tapwater_flange_e9_flanschheizung
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/tapwater/flange/e9/flanschheizung/state
@@ -740,6 +740,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - switch:
       command_topic: heatpump/einstellungen-warmwasser/tapwater/freigabe-zirkulationspumpe/set
+      default_entity_id: switch.heatpump_einstellungen_warmwasser_tapwater_freigabe_zirkulationspumpe
       device:
         identifiers:
           - law14itr
@@ -747,7 +748,6 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater"}'
       json_attributes_topic: heatpump/einstellungen-warmwasser/tapwater/freigabe-zirkulationspumpe
       name: Freigabe Zirkulationspumpe
-      default_entity_id: heatpump_einstellungen_warmwasser_tapwater_freigabe_zirkulationspumpe
       payload_off: 0
       payload_on: 1
       state_off: 0
@@ -756,6 +756,7 @@ mqtt:
       unique_id: heatpump_einstellungen_warmwasser_tapwater_freigabe_zirkulationspumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_m13_heizungspumpe
       device:
         identifiers:
           - law14itr
@@ -764,13 +765,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating","part":"M13"}'
       json_attributes_topic: heatpump/ausgaenge/heating/m13/heizungspumpe
       name: Heizungspumpe
-      default_entity_id: heatpump_ausgaenge_heating_m13_heizungspumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/m13/heizungspumpe/state
       unique_id: heatpump_ausgaenge_heating_m13_heizungspumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_m14_heizungspumpe
       device:
         identifiers:
           - law14itr
@@ -779,13 +780,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating","part":"M14"}'
       json_attributes_topic: heatpump/ausgaenge/heating/m14/heizungspumpe
       name: Heizungspumpe
-      default_entity_id: heatpump_ausgaenge_heating_m14_heizungspumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/m14/heizungspumpe/state
       unique_id: heatpump_ausgaenge_heating_m14_heizungspumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_m15_heizungspumpe
       device:
         identifiers:
           - law14itr
@@ -794,13 +795,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating","part":"M15"}'
       json_attributes_topic: heatpump/ausgaenge/heating/m15/heizungspumpe
       name: Heizungspumpe
-      default_entity_id: heatpump_ausgaenge_heating_m15_heizungspumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/m15/heizungspumpe/state
       unique_id: heatpump_ausgaenge_heating_m15_heizungspumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_m20_heizungspumpe
       device:
         identifiers:
           - law14itr
@@ -809,13 +810,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating","part":"M20"}'
       json_attributes_topic: heatpump/ausgaenge/heating/m20/heizungspumpe
       name: Heizungspumpe
-      default_entity_id: heatpump_ausgaenge_heating_m20_heizungspumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/m20/heizungspumpe/state
       unique_id: heatpump_ausgaenge_heating_m20_heizungspumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_cooling_m17_kuehlpumpe
       device:
         identifiers:
           - law14itr
@@ -824,13 +825,13 @@ mqtt:
       json_attributes_template: '{"domain":"cooling","part":"M17"}'
       json_attributes_topic: heatpump/ausgaenge/cooling/m17/kuehlpumpe
       name: Kühlpumpe
-      default_entity_id: heatpump_ausgaenge_cooling_m17_kuehlpumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/cooling/m17/kuehlpumpe/state
       unique_id: heatpump_ausgaenge_cooling_m17_kuehlpumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_hk2_m22_mischer_auf
       device:
         identifiers:
           - law14itr
@@ -839,13 +840,13 @@ mqtt:
       json_attributes_template: '{"device":"hk2","domain":"heating","part":"M22"}'
       json_attributes_topic: heatpump/ausgaenge/heating/hk2/m22/mischer-auf
       name: Mischer Auf
-      default_entity_id: heatpump_ausgaenge_heating_hk2_m22_mischer_auf
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/hk2/m22/mischer-auf/state
       unique_id: heatpump_ausgaenge_heating_hk2_m22_mischer_auf
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_hk3_m21_mischer_auf
       device:
         identifiers:
           - law14itr
@@ -854,13 +855,13 @@ mqtt:
       json_attributes_template: '{"device":"hk3","domain":"heating","part":"M21"}'
       json_attributes_topic: heatpump/ausgaenge/heating/hk3/m21/mischer-auf
       name: Mischer Auf
-      default_entity_id: heatpump_ausgaenge_heating_hk3_m21_mischer_auf
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/hk3/m21/mischer-auf/state
       unique_id: heatpump_ausgaenge_heating_hk3_m21_mischer_auf
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_hk2_m22_mischer_zu
       device:
         identifiers:
           - law14itr
@@ -869,13 +870,13 @@ mqtt:
       json_attributes_template: '{"device":"hk2","domain":"heating","part":"M22"}'
       json_attributes_topic: heatpump/ausgaenge/heating/hk2/m22/mischer-zu
       name: Mischer Zu
-      default_entity_id: heatpump_ausgaenge_heating_hk2_m22_mischer_zu
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/hk2/m22/mischer-zu/state
       unique_id: heatpump_ausgaenge_heating_hk2_m22_mischer_zu
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_heating_hk3_m21_mischer_zu
       device:
         identifiers:
           - law14itr
@@ -884,13 +885,13 @@ mqtt:
       json_attributes_template: '{"device":"hk3","domain":"heating","part":"M21"}'
       json_attributes_topic: heatpump/ausgaenge/heating/hk3/m21/mischer-zu
       name: Mischer Zu
-      default_entity_id: heatpump_ausgaenge_heating_hk3_m21_mischer_zu
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/heating/hk3/m21/mischer-zu/state
       unique_id: heatpump_ausgaenge_heating_hk3_m21_mischer_zu
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_m11_primaerpumpe
       device:
         identifiers:
           - law14itr
@@ -899,13 +900,13 @@ mqtt:
       json_attributes_template: '{"part":"M11"}'
       json_attributes_topic: heatpump/ausgaenge/m11/primaerpumpe
       name: Primärpumpe
-      default_entity_id: heatpump_ausgaenge_m11_primaerpumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/m11/primaerpumpe/state
       unique_id: heatpump_ausgaenge_m11_primaerpumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_cooling_m12_primaerpumpe_kuehlen
       device:
         identifiers:
           - law14itr
@@ -914,13 +915,13 @@ mqtt:
       json_attributes_template: '{"domain":"cooling","part":"M12"}'
       json_attributes_topic: heatpump/ausgaenge/cooling/m12/primaerpumpe-kuehlen
       name: Primärpumpe Kühlen
-      default_entity_id: heatpump_ausgaenge_cooling_m12_primaerpumpe_kuehlen
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/cooling/m12/primaerpumpe-kuehlen/state
       unique_id: heatpump_ausgaenge_cooling_m12_primaerpumpe_kuehlen
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_h5_sammelstoermeldung
       device:
         identifiers:
           - law14itr
@@ -929,13 +930,13 @@ mqtt:
       json_attributes_template: '{"part":"H5"}'
       json_attributes_topic: heatpump/ausgaenge/h5/sammelstoermeldung
       name: Sammelstörmeldung
-      default_entity_id: heatpump_ausgaenge_h5_sammelstoermeldung
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/h5/sammelstoermeldung/state
       unique_id: heatpump_ausgaenge_h5_sammelstoermeldung
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_pool_m19_schwimmbadpumpe
       device:
         identifiers:
           - law14itr
@@ -944,13 +945,13 @@ mqtt:
       json_attributes_template: '{"domain":"pool","part":"M19"}'
       json_attributes_topic: heatpump/ausgaenge/pool/m19/schwimmbadpumpe
       name: Schwimmbadpumpe
-      default_entity_id: heatpump_ausgaenge_pool_m19_schwimmbadpumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/pool/m19/schwimmbadpumpe/state
       unique_id: heatpump_ausgaenge_pool_m19_schwimmbadpumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_eingaenge_valve_smart_grid_1
       device:
         identifiers:
           - law14itr
@@ -959,13 +960,13 @@ mqtt:
       json_attributes_template: '{"device":"valve"}'
       json_attributes_topic: heatpump/eingaenge/valve/smart-grid-1
       name: Smart Grid 1
-      default_entity_id: heatpump_eingaenge_valve_smart_grid_1
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/eingaenge/valve/smart-grid-1/state
       unique_id: heatpump_eingaenge_valve_smart_grid_1
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_eingaenge_valve_smart_grid_2
       device:
         identifiers:
           - law14itr
@@ -974,13 +975,13 @@ mqtt:
       json_attributes_template: '{"device":"valve"}'
       json_attributes_topic: heatpump/eingaenge/valve/smart-grid-2
       name: Smart Grid 2
-      default_entity_id: heatpump_eingaenge_valve_smart_grid_2
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/eingaenge/valve/smart-grid-2/state
       unique_id: heatpump_eingaenge_valve_smart_grid_2
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_solar_m23_solarpumpe
       device:
         identifiers:
           - law14itr
@@ -989,13 +990,13 @@ mqtt:
       json_attributes_template: '{"part":"M23"}'
       json_attributes_topic: heatpump/ausgaenge/solar/m23/solarpumpe
       name: Solarpumpe
-      default_entity_id: heatpump_ausgaenge_solar_m23_solarpumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/solar/m23/solarpumpe/state
       unique_id: heatpump_ausgaenge_solar_m23_solarpumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_eingaenge_sperre_extern
       device:
         identifiers:
           - law14itr
@@ -1004,13 +1005,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/eingaenge/sperre-extern
       name: Sperre Extern
-      default_entity_id: heatpump_eingaenge_sperre_extern
       payload_off: 1
       payload_on: 0
       state_topic: heatpump/eingaenge/sperre-extern/state
       unique_id: heatpump_eingaenge_sperre_extern
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_n9_umschaltung_raumthermostate_heizen_kuehlen
       device:
         identifiers:
           - law14itr
@@ -1018,13 +1019,13 @@ mqtt:
       json_attributes_template: '{"part":"N9"}'
       json_attributes_topic: heatpump/ausgaenge/n9/umschaltung-raumthermostate-heizen-kuehlen
       name: Umschaltung Raumthermostate Heizen/Kühlen
-      default_entity_id: heatpump_ausgaenge_n9_umschaltung_raumthermostate_heizen_kuehlen
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/n9/umschaltung-raumthermostate-heizen-kuehlen/state
       unique_id: heatpump_ausgaenge_n9_umschaltung_raumthermostate_heizen_kuehlen
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_fan_m2_ventilator
       device:
         identifiers:
           - law14itr
@@ -1033,13 +1034,13 @@ mqtt:
       json_attributes_template: '{"device":"fan","part":"M2"}'
       json_attributes_topic: heatpump/ausgaenge/fan/m2/ventilator
       name: Ventilator
-      default_entity_id: heatpump_ausgaenge_fan_m2_ventilator
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/fan/m2/ventilator/state
       unique_id: heatpump_ausgaenge_fan_m2_ventilator
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_verdichter_1
       device:
         identifiers:
           - law14itr
@@ -1048,13 +1049,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/ausgaenge/verdichter-1
       name: Verdichter 1
-      default_entity_id: heatpump_ausgaenge_verdichter_1
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/verdichter-1/state
       unique_id: heatpump_ausgaenge_verdichter_1
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_verdichter_2
       device:
         identifiers:
           - law14itr
@@ -1063,13 +1064,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/ausgaenge/verdichter-2
       name: Verdichter 2
-      default_entity_id: heatpump_ausgaenge_verdichter_2
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/verdichter-2/state
       unique_id: heatpump_ausgaenge_verdichter_2
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_tapwater_m18_warmwasserpumpe
       device:
         identifiers:
           - law14itr
@@ -1078,13 +1079,13 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater","part":"M18"}'
       json_attributes_topic: heatpump/ausgaenge/tapwater/m18/warmwasserpumpe
       name: Warmwasserpumpe
-      default_entity_id: heatpump_ausgaenge_tapwater_m18_warmwasserpumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/tapwater/m18/warmwasserpumpe/state
       unique_id: heatpump_ausgaenge_tapwater_m18_warmwasserpumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_tapwater_m24_zirkulationspumpe
       device:
         identifiers:
           - law14itr
@@ -1093,13 +1094,13 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater","part":"M24"}'
       json_attributes_topic: heatpump/ausgaenge/tapwater/m24/zirkulationspumpe
       name: Zirkulationspumpe
-      default_entity_id: heatpump_ausgaenge_tapwater_m24_zirkulationspumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/tapwater/m24/zirkulationspumpe/state
       unique_id: heatpump_ausgaenge_tapwater_m24_zirkulationspumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_ausgaenge_m16_zusatzumwaelzpumpe
       device:
         identifiers:
           - law14itr
@@ -1108,13 +1109,13 @@ mqtt:
       json_attributes_template: '{"part":"M16"}'
       json_attributes_topic: heatpump/ausgaenge/m16/zusatzumwaelzpumpe
       name: Zusatzumwälzpumpe
-      default_entity_id: heatpump_ausgaenge_m16_zusatzumwaelzpumpe
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/ausgaenge/m16/zusatzumwaelzpumpe/state
       unique_id: heatpump_ausgaenge_m16_zusatzumwaelzpumpe
       value_template: '{{ value_json.state }}'
   - binary_sensor:
+      default_entity_id: binary_sensor.heatpump_raumtemperaturregelung_heating_valve_zustand_stellventil
       device:
         identifiers:
           - law14itr
@@ -1123,7 +1124,6 @@ mqtt:
       json_attributes_template: '{"device":"valve","domain":"heating"}'
       json_attributes_topic: heatpump/raumtemperaturregelung/heating/valve/zustand-stellventil
       name: Zustand Stellventil
-      default_entity_id: heatpump_raumtemperaturregelung_heating_valve_zustand_stellventil
       payload_off: 0
       payload_on: 1
       state_topic: heatpump/raumtemperaturregelung/heating/valve/zustand-stellventil/state
@@ -1131,6 +1131,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - button:
       command_topic: heatpump/zeitabgleich/set-jahr/set
+      default_entity_id: button.heatpump_zeitabgleich_set_jahr
       device:
         identifiers:
           - law14itr
@@ -1138,11 +1139,11 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitabgleich/set-jahr
       name: set Jahr
-      default_entity_id: heatpump_zeitabgleich_set_jahr
       payload_press: 1
       unique_id: heatpump_zeitabgleich_set_jahr
   - button:
       command_topic: heatpump/zeitabgleich/set-minute/set
+      default_entity_id: button.heatpump_zeitabgleich_set_minute
       device:
         identifiers:
           - law14itr
@@ -1150,11 +1151,11 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitabgleich/set-minute
       name: set Minute
-      default_entity_id: heatpump_zeitabgleich_set_minute
       payload_press: 1
       unique_id: heatpump_zeitabgleich_set_minute
   - button:
       command_topic: heatpump/zeitabgleich/set-monat/set
+      default_entity_id: button.heatpump_zeitabgleich_set_monat
       device:
         identifiers:
           - law14itr
@@ -1162,11 +1163,11 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitabgleich/set-monat
       name: set Monat
-      default_entity_id: heatpump_zeitabgleich_set_monat
       payload_press: 1
       unique_id: heatpump_zeitabgleich_set_monat
   - button:
       command_topic: heatpump/zeitabgleich/set-stunde/set
+      default_entity_id: button.heatpump_zeitabgleich_set_stunde
       device:
         identifiers:
           - law14itr
@@ -1174,11 +1175,11 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitabgleich/set-stunde
       name: set Stunde
-      default_entity_id: heatpump_zeitabgleich_set_stunde
       payload_press: 1
       unique_id: heatpump_zeitabgleich_set_stunde
   - button:
       command_topic: heatpump/zeitabgleich/set-tag/set
+      default_entity_id: button.heatpump_zeitabgleich_set_tag
       device:
         identifiers:
           - law14itr
@@ -1186,11 +1187,11 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitabgleich/set-tag
       name: set Tag
-      default_entity_id: heatpump_zeitabgleich_set_tag
       payload_press: 1
       unique_id: heatpump_zeitabgleich_set_tag
   - button:
       command_topic: heatpump/zeitabgleich/set-wochentag/set
+      default_entity_id: button.heatpump_zeitabgleich_set_wochentag
       device:
         identifiers:
           - law14itr
@@ -1198,10 +1199,10 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitabgleich/set-wochentag
       name: set Wochentag
-      default_entity_id: heatpump_zeitabgleich_set_wochentag
       payload_press: 1
       unique_id: heatpump_zeitabgleich_set_wochentag
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_external_heater_e10_2_waermeerzeuger
       device:
         identifiers:
           - law14itr
@@ -1210,13 +1211,13 @@ mqtt:
       json_attributes_template: '{"device":"external-heater","part":"E10"}'
       json_attributes_topic: heatpump/laufzeiten/external-heater/e10/2-waermeerzeuger
       name: 2.Wärmeerzeuger
-      default_entity_id: heatpump_laufzeiten_external_heater_e10_2_waermeerzeuger
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/external-heater/e10/2-waermeerzeuger/state
       unique_id: heatpump_laufzeiten_external_heater_e10_2_waermeerzeuger
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_lueftung_ablufttemperatur
       device:
         identifiers:
           - law14itr
@@ -1225,7 +1226,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/betriebsdaten/lueftung/ablufttemperatur
       name: Ablufttemperatur
-      default_entity_id: heatpump_betriebsdaten_lueftung_ablufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/ablufttemperatur/state
       unique_id: heatpump_betriebsdaten_lueftung_ablufttemperatur
@@ -1233,6 +1233,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/1-2-3-heizkreis/heating/absenk-anhebwert/set
+      default_entity_id: number.heatpump_zeitprogramm_1_2_3_heizkreis_heating_absenk_anhebwert
       device:
         identifiers:
           - law14itr
@@ -1243,13 +1244,13 @@ mqtt:
       max: 19
       min: 0
       name: Absenk- / Anhebwert
-      default_entity_id: heatpump_zeitprogramm_1_2_3_heizkreis_heating_absenk_anhebwert
       state_topic: heatpump/zeitprogramm/1-2-3-heizkreis/heating/absenk-anhebwert/state
       unique_id: heatpump_zeitprogramm_1_2_3_heizkreis_heating_absenk_anhebwert
       unit_of_measurement: K
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/betriebsmodus/anzahl-partystunden/set
+      default_entity_id: number.heatpump_betriebsmodus_anzahl_partystunden
       device:
         identifiers:
           - law14itr
@@ -1260,13 +1261,13 @@ mqtt:
       max: 72
       min: 0
       name: Anzahl Partystunden
-      default_entity_id: heatpump_betriebsmodus_anzahl_partystunden
       state_topic: heatpump/betriebsmodus/anzahl-partystunden/state
       unique_id: heatpump_betriebsmodus_anzahl_partystunden
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/betriebsmodus/anzahl-urlaubstage/set
+      default_entity_id: number.heatpump_betriebsmodus_anzahl_urlaubstage
       device:
         identifiers:
           - law14itr
@@ -1277,12 +1278,12 @@ mqtt:
       max: 150
       min: 0
       name: Anzahl Urlaubstage
-      default_entity_id: heatpump_betriebsmodus_anzahl_urlaubstage
       state_topic: heatpump/betriebsmodus/anzahl-urlaubstage/state
       unique_id: heatpump_betriebsmodus_anzahl_urlaubstage
       unit_of_measurement: day
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_aufgenommene_elektrische_leistung
       device:
         identifiers:
           - law14itr
@@ -1291,7 +1292,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/energiemanagementsysteme/leistungen-und-ueberschuss/aufgenommene-elektrische-leistung
       name: Aufgenommene elektrische Leistung
-      default_entity_id: heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_aufgenommene_elektrische_leistung
       state_class: measurement
       state_topic: heatpump/energiemanagementsysteme/leistungen-und-ueberschuss/aufgenommene-elektrische-leistung/state
       unique_id: heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_aufgenommene_elektrische_leistung
@@ -1299,6 +1299,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/aussentemperatur/aussentemperatur-bms-extern/set
+      default_entity_id: number.heatpump_aussentemperatur_aussentemperatur_bms_extern
       device:
         identifiers:
           - law14itr
@@ -1309,13 +1310,13 @@ mqtt:
       max: 999
       min: -999
       name: Aussentemperatur BMS (extern)
-      default_entity_id: heatpump_aussentemperatur_aussentemperatur_bms_extern
       state_topic: heatpump/aussentemperatur/aussentemperatur-bms-extern/state
       unique_id: heatpump_aussentemperatur_aussentemperatur_bms_extern
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/auswahl-heizkreis/set
+      default_entity_id: select.heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_auswahl_heizkreis
       device:
         identifiers:
           - law14itr
@@ -1323,7 +1324,6 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/auswahl-heizkreis
       name: Auswahl Heizkreis
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_auswahl_heizkreis
       options:
         - 2.Heizkreis
         - 3.Heizkreis
@@ -1332,6 +1332,7 @@ mqtt:
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_auswahl_heizkreis
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_lueftung_aussenlufttemperatur
       device:
         identifiers:
           - law14itr
@@ -1340,13 +1341,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/betriebsdaten/lueftung/aussenlufttemperatur
       name: Außenlufttemperatur
-      default_entity_id: heatpump_betriebsdaten_lueftung_aussenlufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/aussenlufttemperatur/state
       unique_id: heatpump_betriebsdaten_lueftung_aussenlufttemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_r1_aussentemperatur
       device:
         identifiers:
           - law14itr
@@ -1355,7 +1356,6 @@ mqtt:
       json_attributes_template: '{"part":"R1"}'
       json_attributes_topic: heatpump/betriebsdaten/r1/aussentemperatur
       name: Außentemperatur
-      default_entity_id: heatpump_betriebsdaten_r1_aussentemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/r1/aussentemperatur/state
       unique_id: heatpump_betriebsdaten_r1_aussentemperatur
@@ -1363,6 +1363,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/betriebsmodus/betriebsmodus/set
+      default_entity_id: select.heatpump_betriebsmodus_betriebsmodus
       device:
         identifiers:
           - law14itr
@@ -1370,7 +1371,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/betriebsmodus/betriebsmodus
       name: Betriebsmodus
-      default_entity_id: heatpump_betriebsmodus_betriebsmodus
       options:
         - 2.Wärmeerzeuger
         - Kühlen
@@ -1383,6 +1383,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitfunktion/dienstag/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitfunktion_dienstag
       device:
         identifiers:
           - law14itr
@@ -1390,7 +1391,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/dienstag
       name: Dienstag
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_dienstag
       options:
         - Ja
         - Nein
@@ -1401,6 +1401,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitfunktion/donnerstag/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitfunktion_donnerstag
       device:
         identifiers:
           - law14itr
@@ -1408,7 +1409,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/donnerstag
       name: Donnerstag
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_donnerstag
       options:
         - Ja
         - Nein
@@ -1418,6 +1418,7 @@ mqtt:
       unique_id: heatpump_zeitprogramm_zeitfunktion_donnerstag
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_lueftung_fan_drehzahl_abluftventilator
       device:
         identifiers:
           - law14itr
@@ -1426,13 +1427,13 @@ mqtt:
       json_attributes_template: '{"device":"fan"}'
       json_attributes_topic: heatpump/betriebsdaten/lueftung/fan/drehzahl-abluftventilator
       name: Drehzahl Abluftventilator
-      default_entity_id: heatpump_betriebsdaten_lueftung_fan_drehzahl_abluftventilator
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/fan/drehzahl-abluftventilator/state
       unique_id: heatpump_betriebsdaten_lueftung_fan_drehzahl_abluftventilator
       unit_of_measurement: Hz
       value_template: '{{ value_json.state / 60 }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_lueftung_fan_drehzahl_zuluftventilator
       device:
         identifiers:
           - law14itr
@@ -1441,7 +1442,6 @@ mqtt:
       json_attributes_template: '{"device":"fan"}'
       json_attributes_topic: heatpump/betriebsdaten/lueftung/fan/drehzahl-zuluftventilator
       name: Drehzahl Zuluftventilator
-      default_entity_id: heatpump_betriebsdaten_lueftung_fan_drehzahl_zuluftventilator
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/fan/drehzahl-zuluftventilator/state
       unique_id: heatpump_betriebsdaten_lueftung_fan_drehzahl_zuluftventilator
@@ -1449,6 +1449,7 @@ mqtt:
       value_template: '{{ value_json.state / 60 }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/ende-minute-1/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_ende_minute_1
       device:
         identifiers:
           - law14itr
@@ -1458,13 +1459,13 @@ mqtt:
       max: 59
       min: 0
       name: Ende Minute 1
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_ende_minute_1
       state_topic: heatpump/zeitprogramm/zeitfunktion/ende-minute-1/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_ende_minute_1
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/ende-minute-2/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_ende_minute_2
       device:
         identifiers:
           - law14itr
@@ -1474,13 +1475,13 @@ mqtt:
       max: 59
       min: 0
       name: Ende Minute 2
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_ende_minute_2
       state_topic: heatpump/zeitprogramm/zeitfunktion/ende-minute-2/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_ende_minute_2
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/ende-stunde-1/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_ende_stunde_1
       device:
         identifiers:
           - law14itr
@@ -1490,13 +1491,13 @@ mqtt:
       max: 23
       min: 0
       name: Ende Stunde 1
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_ende_stunde_1
       state_topic: heatpump/zeitprogramm/zeitfunktion/ende-stunde-1/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_ende_stunde_1
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/ende-stunde-2/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_ende_stunde_2
       device:
         identifiers:
           - law14itr
@@ -1506,13 +1507,13 @@ mqtt:
       max: 23
       min: 0
       name: Ende Stunde 2
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_ende_stunde_2
       state_topic: heatpump/zeitprogramm/zeitfunktion/ende-stunde-2/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_ende_stunde_2
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/festwertemperatur/set
+      default_entity_id: number.heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_festwertemperatur
       device:
         identifiers:
           - law14itr
@@ -1523,13 +1524,13 @@ mqtt:
       max: 60
       min: 20
       name: Festwertemperatur
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_festwertemperatur
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/festwertemperatur/state
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_festwertemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/festwertsolltemperatur/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_festwertsolltemperatur
       device:
         identifiers:
           - law14itr
@@ -1540,12 +1541,12 @@ mqtt:
       max: 60
       min: 18
       name: Festwertsolltemperatur
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_festwertsolltemperatur
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/festwertsolltemperatur/state
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_festwertsolltemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_tapwater_flange_e9_flanschheizung
       device:
         identifiers:
           - law14itr
@@ -1554,13 +1555,13 @@ mqtt:
       json_attributes_template: '{"device":"flange","domain":"tapwater","part":"E9"}'
       json_attributes_topic: heatpump/laufzeiten/tapwater/flange/e9/flanschheizung
       name: Flanschheizung
-      default_entity_id: heatpump_laufzeiten_tapwater_flange_e9_flanschheizung
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/tapwater/flange/e9/flanschheizung/state
       unique_id: heatpump_laufzeiten_tapwater_flange_e9_flanschheizung
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_lueftung_fortlufttemperatur
       device:
         identifiers:
           - law14itr
@@ -1569,7 +1570,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/betriebsdaten/lueftung/fortlufttemperatur
       name: Fortlufttemperatur
-      default_entity_id: heatpump_betriebsdaten_lueftung_fortlufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/fortlufttemperatur/state
       unique_id: heatpump_betriebsdaten_lueftung_fortlufttemperatur
@@ -1577,6 +1577,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitfunktion/freitag/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitfunktion_freitag
       device:
         identifiers:
           - law14itr
@@ -1584,7 +1585,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/freitag
       name: Freitag
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_freitag
       options:
         - Ja
         - Nein
@@ -1595,6 +1595,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-waermeerzeuger/external-heater/grenztemperatur-parallel/set
+      default_entity_id: number.heatpump_einstellungen_2_waermeerzeuger_external_heater_grenztemperatur_parallel
       device:
         identifiers:
           - law14itr
@@ -1605,13 +1606,13 @@ mqtt:
       max: 35
       min: -25
       name: Grenztemperatur parallel
-      default_entity_id: heatpump_einstellungen_2_waermeerzeuger_external_heater_grenztemperatur_parallel
       state_topic: heatpump/einstellungen-2-waermeerzeuger/external-heater/grenztemperatur-parallel/state
       unique_id: heatpump_einstellungen_2_waermeerzeuger_external_heater_grenztemperatur_parallel
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/heizkurvenendpunkt/set
+      default_entity_id: number.heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_heizkurvenendpunkt
       device:
         identifiers:
           - law14itr
@@ -1622,13 +1623,13 @@ mqtt:
       max: 70
       min: 20
       name: Heizkurvenendpunkt
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_heizkurvenendpunkt
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/heizkurvenendpunkt/state
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_heizkurvenendpunkt
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/heizkurvenendpunkt/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_heizkurvenendpunkt
       device:
         identifiers:
           - law14itr
@@ -1639,12 +1640,12 @@ mqtt:
       max: 70
       min: 20
       name: Heizkurvenendpunkt
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_heizkurvenendpunkt
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/heizkurvenendpunkt/state
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_heizkurvenendpunkt
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_heating_m13_heizungspumpe
       device:
         identifiers:
           - law14itr
@@ -1653,7 +1654,6 @@ mqtt:
       json_attributes_template: '{"domain":"heating","part":"M13"}'
       json_attributes_topic: heatpump/laufzeiten/heating/m13/heizungspumpe
       name: Heizungspumpe
-      default_entity_id: heatpump_laufzeiten_heating_m13_heizungspumpe
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/heating/m13/heizungspumpe/state
       unique_id: heatpump_laufzeiten_heating_m13_heizungspumpe
@@ -1661,6 +1661,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/hysterese/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_hysterese
       device:
         identifiers:
           - law14itr
@@ -1671,7 +1672,6 @@ mqtt:
       max: 5
       min: 0.5
       name: Hysterese
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_hysterese
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/hysterese/state
       step: 0.1
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_hysterese
@@ -1679,6 +1679,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-schwimmbad/pool/hysterese/set
+      default_entity_id: number.heatpump_einstellungen_schwimmbad_pool_hysterese
       device:
         identifiers:
           - law14itr
@@ -1689,13 +1690,13 @@ mqtt:
       max: 20
       min: 1
       name: Hysterese
-      default_entity_id: heatpump_einstellungen_schwimmbad_pool_hysterese
       state_topic: heatpump/einstellungen-schwimmbad/pool/hysterese/state
       unique_id: heatpump_einstellungen_schwimmbad_pool_hysterese
       unit_of_measurement: K
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-warmwasser/tapwater/hysterese/set
+      default_entity_id: number.heatpump_einstellungen_warmwasser_tapwater_hysterese
       device:
         identifiers:
           - law14itr
@@ -1706,13 +1707,13 @@ mqtt:
       max: 15
       min: 2
       name: Hysterese
-      default_entity_id: heatpump_einstellungen_warmwasser_tapwater_hysterese
       state_topic: heatpump/einstellungen-warmwasser/tapwater/hysterese/state
       unique_id: heatpump_einstellungen_warmwasser_tapwater_hysterese
       unit_of_measurement: K
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitabgleich/jahr/set
+      default_entity_id: number.heatpump_zeitabgleich_jahr
       device:
         identifiers:
           - law14itr
@@ -1722,12 +1723,12 @@ mqtt:
       max: 99
       min: 0
       name: Jahr
-      default_entity_id: heatpump_zeitabgleich_jahr
       state_topic: heatpump/zeitabgleich/jahr/state
       unique_id: heatpump_zeitabgleich_jahr
       unit_of_measurement: year
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_solar_r23_kollektorfuehler
       device:
         identifiers:
           - law14itr
@@ -1736,7 +1737,6 @@ mqtt:
       json_attributes_template: '{"part":"R23"}'
       json_attributes_topic: heatpump/betriebsdaten/solar/r23/kollektorfuehler
       name: Kollektorfühler
-      default_entity_id: heatpump_betriebsdaten_solar_r23_kollektorfuehler
       state_class: measurement
       state_topic: heatpump/betriebsdaten/solar/r23/kollektorfuehler/state
       unique_id: heatpump_betriebsdaten_solar_r23_kollektorfuehler
@@ -1744,6 +1744,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/cooling/kuehlung-raumsolltemperatur/set
+      default_entity_id: number.heatpump_einstellungen_2_3_heiz_kuehlkreis_cooling_kuehlung_raumsolltemperatur
       device:
         identifiers:
           - law14itr
@@ -1754,13 +1755,13 @@ mqtt:
       max: 30
       min: 15
       name: Kühlung Raumsolltemperatur
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_cooling_kuehlung_raumsolltemperatur
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/cooling/kuehlung-raumsolltemperatur/state
       step: 0.5
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_cooling_kuehlung_raumsolltemperatur
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/maximale-temperatur/set
+      default_entity_id: number.heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_maximale_temperatur
       device:
         identifiers:
           - law14itr
@@ -1771,13 +1772,13 @@ mqtt:
       max: 70
       min: 30
       name: Maximale Temperatur
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_maximale_temperatur
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/maximale-temperatur/state
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_maximale_temperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitabgleich/minute/set
+      default_entity_id: number.heatpump_zeitabgleich_minute
       device:
         identifiers:
           - law14itr
@@ -1787,13 +1788,13 @@ mqtt:
       max: 59
       min: 0
       name: Minute
-      default_entity_id: heatpump_zeitabgleich_minute
       state_topic: heatpump/zeitabgleich/minute/state
       unique_id: heatpump_zeitabgleich_minute
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-waermeerzeuger/external-heater/mischer-hysterese/set
+      default_entity_id: number.heatpump_einstellungen_2_waermeerzeuger_external_heater_mischer_hysterese
       device:
         identifiers:
           - law14itr
@@ -1804,7 +1805,6 @@ mqtt:
       max: 2
       min: 0.5
       name: Mischer Hysterese
-      default_entity_id: heatpump_einstellungen_2_waermeerzeuger_external_heater_mischer_hysterese
       state_topic: heatpump/einstellungen-2-waermeerzeuger/external-heater/mischer-hysterese/state
       step: 0.1
       unique_id: heatpump_einstellungen_2_waermeerzeuger_external_heater_mischer_hysterese
@@ -1812,6 +1812,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/mischerhysterese/set
+      default_entity_id: number.heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_mischerhysterese
       device:
         identifiers:
           - law14itr
@@ -1822,7 +1823,6 @@ mqtt:
       max: 2
       min: 0.5
       name: Mischerhysterese
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_mischerhysterese
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/mischerhysterese/state
       step: 0.1
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_mischerhysterese
@@ -1830,6 +1830,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-waermeerzeuger/external-heater/mischerlaufzeit/set
+      default_entity_id: number.heatpump_einstellungen_2_waermeerzeuger_external_heater_mischerlaufzeit
       device:
         identifiers:
           - law14itr
@@ -1840,13 +1841,13 @@ mqtt:
       max: 6
       min: 1
       name: Mischerlaufzeit
-      default_entity_id: heatpump_einstellungen_2_waermeerzeuger_external_heater_mischerlaufzeit
       state_topic: heatpump/einstellungen-2-waermeerzeuger/external-heater/mischerlaufzeit/state
       unique_id: heatpump_einstellungen_2_waermeerzeuger_external_heater_mischerlaufzeit
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/mischerlaufzeit/set
+      default_entity_id: number.heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_mischerlaufzeit
       device:
         identifiers:
           - law14itr
@@ -1857,13 +1858,13 @@ mqtt:
       max: 6
       min: 1
       name: Mischerlaufzeit
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_mischerlaufzeit
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/mischerlaufzeit/state
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_mischerlaufzeit
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitfunktion/mittwoch/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitfunktion_mittwoch
       device:
         identifiers:
           - law14itr
@@ -1871,7 +1872,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/mittwoch
       name: Mittwoch
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_mittwoch
       options:
         - Ja
         - Nein
@@ -1882,6 +1882,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitabgleich/monat/set
+      default_entity_id: number.heatpump_zeitabgleich_monat
       device:
         identifiers:
           - law14itr
@@ -1891,13 +1892,13 @@ mqtt:
       max: 12
       min: 1
       name: Monat
-      default_entity_id: heatpump_zeitabgleich_monat
       state_topic: heatpump/zeitabgleich/monat/state
       unique_id: heatpump_zeitabgleich_monat
       unit_of_measurement: month
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitfunktion/montag/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitfunktion_montag
       device:
         identifiers:
           - law14itr
@@ -1905,7 +1906,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/montag
       name: Montag
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_montag
       options:
         - Ja
         - Nein
@@ -1916,6 +1916,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/energiemanagementsysteme/leistungen-und-ueberschuss/pv-ueberschuss-fuer-smart-grid-von-wr-em/set
+      default_entity_id: number.heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_pv_ueberschuss_fuer_smart_grid_von_wr_em
       device:
         identifiers:
           - law14itr
@@ -1926,7 +1927,6 @@ mqtt:
       max: 32767
       min: -32768
       name: PV Überschuss für Smart-Grid von WR/EM
-      default_entity_id: heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_pv_ueberschuss_fuer_smart_grid_von_wr_em
       state_topic: heatpump/energiemanagementsysteme/leistungen-und-ueberschuss/pv-ueberschuss-fuer-smart-grid-von-wr-em/state
       step: 10
       unique_id: heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_pv_ueberschuss_fuer_smart_grid_von_wr_em
@@ -1934,6 +1934,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/parallelverschiebung/set
+      default_entity_id: number.heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_parallelverschiebung
       device:
         identifiers:
           - law14itr
@@ -1944,12 +1945,12 @@ mqtt:
       max: 19
       min: -19
       name: Parallelverschiebung
-      default_entity_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_parallelverschiebung
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/parallelverschiebung/state
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_parallelverschiebung
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/parallelverschiebung/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_parallelverschiebung
       device:
         identifiers:
           - law14itr
@@ -1960,11 +1961,11 @@ mqtt:
       max: 19
       min: -19
       name: Parallelverschiebung
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_parallelverschiebung
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/parallelverschiebung/state
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_parallelverschiebung
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_m11_primaerpumpe_ventilator
       device:
         identifiers:
           - law14itr
@@ -1973,7 +1974,6 @@ mqtt:
       json_attributes_template: '{"part":"M11"}'
       json_attributes_topic: heatpump/laufzeiten/m11/primaerpumpe-ventilator
       name: Primärpumpe / Ventilator
-      default_entity_id: heatpump_laufzeiten_m11_primaerpumpe_ventilator
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/m11/primaerpumpe-ventilator/state
       unique_id: heatpump_laufzeiten_m11_primaerpumpe_ventilator
@@ -1981,6 +1981,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/raumtemperaturregelung/heating/raumadressen-1-2-3-heiz-kuehlkreis/set
+      default_entity_id: number.heatpump_raumtemperaturregelung_heating_raumadressen_1_2_3_heiz_kuehlkreis
       device:
         identifiers:
           - law14itr
@@ -1990,11 +1991,11 @@ mqtt:
       max: 79
       min: 50
       name: Raumadressen 1./2./3.Heiz/Kühlkreis
-      default_entity_id: heatpump_raumtemperaturregelung_heating_raumadressen_1_2_3_heiz_kuehlkreis
       state_topic: heatpump/raumtemperaturregelung/heating/raumadressen-1-2-3-heiz-kuehlkreis/state
       unique_id: heatpump_raumtemperaturregelung_heating_raumadressen_1_2_3_heiz_kuehlkreis
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_raumfeuchte_1_rt_rth_econ
       device:
         identifiers:
           - law14itr
@@ -2003,13 +2004,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/raumfeuchte-1-rt-rth-econ
       name: Raumfeuchte 1 / RT-RTH Econ
-      default_entity_id: heatpump_betriebsdaten_heating_raumfeuchte_1_rt_rth_econ
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumfeuchte-1-rt-rth-econ/state
       unique_id: heatpump_betriebsdaten_heating_raumfeuchte_1_rt_rth_econ
       unit_of_measurement: '%'
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_raumfeuchte_2
       device:
         identifiers:
           - law14itr
@@ -2018,7 +2019,6 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/raumfeuchte-2
       name: Raumfeuchte 2
-      default_entity_id: heatpump_betriebsdaten_heating_raumfeuchte_2
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumfeuchte-2/state
       unique_id: heatpump_betriebsdaten_heating_raumfeuchte_2
@@ -2026,6 +2026,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/raumtemperaturregelung/heating/raumfeuchte-50-79-bms/set
+      default_entity_id: number.heatpump_raumtemperaturregelung_heating_raumfeuchte_50_79_bms
       device:
         identifiers:
           - law14itr
@@ -2036,7 +2037,6 @@ mqtt:
       max: 90
       min: 20
       name: Raumfeuchte 50-79 BMS
-      default_entity_id: heatpump_raumtemperaturregelung_heating_raumfeuchte_50_79_bms
       state_topic: heatpump/raumtemperaturregelung/heating/raumfeuchte-50-79-bms/state
       step: 0.1
       unique_id: heatpump_raumtemperaturregelung_heating_raumfeuchte_50_79_bms
@@ -2044,6 +2044,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/raumtemperaturregelung/heating/raumfreigabe-50-79-bms/set
+      default_entity_id: select.heatpump_raumtemperaturregelung_heating_raumfreigabe_50_79_bms
       device:
         identifiers:
           - law14itr
@@ -2051,7 +2052,6 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/raumtemperaturregelung/heating/raumfreigabe-50-79-bms
       name: Raumfreigabe 50-79 BMS
-      default_entity_id: heatpump_raumtemperaturregelung_heating_raumfreigabe_50_79_bms
       options:
         - Heizen (Kühlen gesperrt)
         - Heizen und Kühlen
@@ -2061,6 +2061,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/raumtemperaturregelung/heating/raumsolltemperatur-50-79-bms/set
+      default_entity_id: number.heatpump_raumtemperaturregelung_heating_raumsolltemperatur_50_79_bms
       device:
         identifiers:
           - law14itr
@@ -2071,7 +2072,6 @@ mqtt:
       max: 30
       min: 10
       name: Raumsolltemperatur 50-79 BMS
-      default_entity_id: heatpump_raumtemperaturregelung_heating_raumsolltemperatur_50_79_bms
       state_topic: heatpump/raumtemperaturregelung/heating/raumsolltemperatur-50-79-bms/state
       step: 0.1
       unique_id: heatpump_raumtemperaturregelung_heating_raumsolltemperatur_50_79_bms
@@ -2079,6 +2079,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/raumtemperatur/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_raumtemperatur
       device:
         identifiers:
           - law14itr
@@ -2089,13 +2090,13 @@ mqtt:
       max: 30
       min: 15
       name: Raumtemperatur
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_raumtemperatur
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/raumtemperatur/state
       step: 0.1
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_raumtemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_raumtemperatur_1_rt_rth_econ
       device:
         identifiers:
           - law14itr
@@ -2104,13 +2105,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/raumtemperatur-1-rt-rth-econ
       name: Raumtemperatur 1 / RT-RTH Econ
-      default_entity_id: heatpump_betriebsdaten_heating_raumtemperatur_1_rt_rth_econ
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumtemperatur-1-rt-rth-econ/state
       unique_id: heatpump_betriebsdaten_heating_raumtemperatur_1_rt_rth_econ
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_raumtemperatur_2
       device:
         identifiers:
           - law14itr
@@ -2119,7 +2120,6 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/raumtemperatur-2
       name: Raumtemperatur 2
-      default_entity_id: heatpump_betriebsdaten_heating_raumtemperatur_2
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumtemperatur-2/state
       unique_id: heatpump_betriebsdaten_heating_raumtemperatur_2
@@ -2127,6 +2127,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/raumtemperaturregelung/heating/raumtemperatur-50-79-bms/set
+      default_entity_id: number.heatpump_raumtemperaturregelung_heating_raumtemperatur_50_79_bms
       device:
         identifiers:
           - law14itr
@@ -2137,13 +2138,13 @@ mqtt:
       max: 50
       min: 10
       name: Raumtemperatur 50-79 BMS
-      default_entity_id: heatpump_raumtemperaturregelung_heating_raumtemperatur_50_79_bms
       state_topic: heatpump/raumtemperaturregelung/heating/raumtemperatur-50-79-bms/state
       step: 0.1
       unique_id: heatpump_raumtemperaturregelung_heating_raumtemperatur_50_79_bms
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_passiv_kuehlen_cooling_r4_ruecklauftemperatur
       device:
         identifiers:
           - law14itr
@@ -2152,13 +2153,13 @@ mqtt:
       json_attributes_template: '{"domain":"cooling","part":"R4"}'
       json_attributes_topic: heatpump/betriebsdaten/passiv-kuehlen/cooling/r4/ruecklauftemperatur
       name: Rücklauftemperatur
-      default_entity_id: heatpump_betriebsdaten_passiv_kuehlen_cooling_r4_ruecklauftemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/passiv-kuehlen/cooling/r4/ruecklauftemperatur/state
       unique_id: heatpump_betriebsdaten_passiv_kuehlen_cooling_r4_ruecklauftemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_passiv_aktiv_kuehlen_cooling_r24_ruecklauftemperatur_gemaess_primaerkreis
       device:
         identifiers:
           - law14itr
@@ -2167,7 +2168,6 @@ mqtt:
       json_attributes_template: '{"domain":"cooling","part":"R24"}'
       json_attributes_topic: heatpump/betriebsdaten/passiv-aktiv-kuehlen/cooling/r24/ruecklauftemperatur-gemaess-primaerkreis
       name: Rücklauftemperatur gemäß Primärkreis
-      default_entity_id: heatpump_betriebsdaten_passiv_aktiv_kuehlen_cooling_r24_ruecklauftemperatur_gemaess_primaerkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/passiv-aktiv-kuehlen/cooling/r24/ruecklauftemperatur-gemaess-primaerkreis/state
       unique_id: heatpump_betriebsdaten_passiv_aktiv_kuehlen_cooling_r24_ruecklauftemperatur_gemaess_primaerkreis
@@ -2175,6 +2175,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitfunktion/samstag/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitfunktion_samstag
       device:
         identifiers:
           - law14itr
@@ -2182,7 +2183,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/samstag
       name: Samstag
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_samstag
       options:
         - Ja
         - Nein
@@ -2192,6 +2192,7 @@ mqtt:
       unique_id: heatpump_zeitprogramm_zeitfunktion_samstag
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_pool_m19_schwimmbadpumpe
       device:
         identifiers:
           - law14itr
@@ -2200,13 +2201,13 @@ mqtt:
       json_attributes_template: '{"domain":"pool","part":"M19"}'
       json_attributes_topic: heatpump/laufzeiten/pool/m19/schwimmbadpumpe
       name: Schwimmbadpumpe
-      default_entity_id: heatpump_laufzeiten_pool_m19_schwimmbadpumpe
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/pool/m19/schwimmbadpumpe/state
       unique_id: heatpump_laufzeiten_pool_m19_schwimmbadpumpe
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_systemstatus_sensorfehler
       device:
         identifiers:
           - law14itr
@@ -2215,7 +2216,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/systemstatus/sensorfehler
       name: Sensorfehler
-      default_entity_id: heatpump_systemstatus_sensorfehler
       options:
         - 2.Heizkreisfühler
         - 3.Heizkreisfühler
@@ -2249,6 +2249,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/energiemanagementsysteme/sg-ready/smart-grid/set
+      default_entity_id: select.heatpump_energiemanagementsysteme_sg_ready_smart_grid
       device:
         identifiers:
           - law14itr
@@ -2256,7 +2257,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/energiemanagementsysteme/sg-ready/smart-grid
       name: Smart Grid
-      default_entity_id: heatpump_energiemanagementsysteme_sg_ready_smart_grid
       options:
         - Hardwareeingang
         - Zustand dunkelgrün
@@ -2267,6 +2267,7 @@ mqtt:
       unique_id: heatpump_energiemanagementsysteme_sg_ready_smart_grid
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_energiemanagementsysteme_softwarestand_software_index
       device:
         identifiers:
           - law14itr
@@ -2274,12 +2275,12 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/energiemanagementsysteme/softwarestand/software-index
       name: Software Index
-      default_entity_id: heatpump_energiemanagementsysteme_softwarestand_software_index
       state_class: measurement
       state_topic: heatpump/energiemanagementsysteme/softwarestand/software-index/state
       unique_id: heatpump_energiemanagementsysteme_softwarestand_software_index
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_energiemanagementsysteme_softwarestand_software_nummer
       device:
         identifiers:
           - law14itr
@@ -2287,12 +2288,12 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/energiemanagementsysteme/softwarestand/software-nummer
       name: Software Nummer
-      default_entity_id: heatpump_energiemanagementsysteme_softwarestand_software_nummer
       state_class: measurement
       state_topic: heatpump/energiemanagementsysteme/softwarestand/software-nummer/state
       unique_id: heatpump_energiemanagementsysteme_softwarestand_software_nummer
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_energiemanagementsysteme_softwarestand_software_version
       device:
         identifiers:
           - law14itr
@@ -2300,11 +2301,11 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/energiemanagementsysteme/softwarestand/software-version
       name: Software Version
-      default_entity_id: heatpump_energiemanagementsysteme_softwarestand_software_version
       state_topic: heatpump/energiemanagementsysteme/softwarestand/software-version/state
       unique_id: heatpump_energiemanagementsysteme_softwarestand_software_version
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_solar_r22_solarspeicher
       device:
         identifiers:
           - law14itr
@@ -2313,7 +2314,6 @@ mqtt:
       json_attributes_template: '{"part":"R22"}'
       json_attributes_topic: heatpump/betriebsdaten/solar/r22/solarspeicher
       name: Solarspeicher
-      default_entity_id: heatpump_betriebsdaten_solar_r22_solarspeicher
       state_class: measurement
       state_topic: heatpump/betriebsdaten/solar/r22/solarspeicher/state
       unique_id: heatpump_betriebsdaten_solar_r22_solarspeicher
@@ -2321,6 +2321,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-schwimmbad/pool/solltemperatur/set
+      default_entity_id: number.heatpump_einstellungen_schwimmbad_pool_solltemperatur
       device:
         identifiers:
           - law14itr
@@ -2331,13 +2332,13 @@ mqtt:
       max: 60
       min: 5
       name: Solltemperatur
-      default_entity_id: heatpump_einstellungen_schwimmbad_pool_solltemperatur
       state_topic: heatpump/einstellungen-schwimmbad/pool/solltemperatur/state
       unique_id: heatpump_einstellungen_schwimmbad_pool_solltemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur/set
+      default_entity_id: number.heatpump_einstellungen_warmwasser_tapwater_solltemperatur
       device:
         identifiers:
           - law14itr
@@ -2346,12 +2347,12 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater"}'
       json_attributes_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur
       name: Solltemperatur
-      default_entity_id: heatpump_einstellungen_warmwasser_tapwater_solltemperatur
       state_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur/state
       unique_id: heatpump_einstellungen_warmwasser_tapwater_solltemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_hk2_solltemperatur_2_heizkreis
       device:
         identifiers:
           - law14itr
@@ -2360,13 +2361,13 @@ mqtt:
       json_attributes_template: '{"device":"hk2","domain":"heating"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/hk2/solltemperatur-2-heizkreis
       name: Solltemperatur 2.Heizkreis
-      default_entity_id: heatpump_betriebsdaten_heating_hk2_solltemperatur_2_heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk2/solltemperatur-2-heizkreis/state
       unique_id: heatpump_betriebsdaten_heating_hk2_solltemperatur_2_heizkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_hk3_solltemperatur_3_heizkreis
       device:
         identifiers:
           - law14itr
@@ -2375,7 +2376,6 @@ mqtt:
       json_attributes_template: '{"device":"hk3","domain":"heating"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/hk3/solltemperatur-3-heizkreis
       name: Solltemperatur 3.Heizkreis
-      default_entity_id: heatpump_betriebsdaten_heating_hk3_solltemperatur_3_heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk3/solltemperatur-3-heizkreis/state
       unique_id: heatpump_betriebsdaten_heating_hk3_solltemperatur_3_heizkreis
@@ -2383,6 +2383,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur-maximal/set
+      default_entity_id: number.heatpump_einstellungen_warmwasser_tapwater_solltemperatur_maximal
       device:
         identifiers:
           - law14itr
@@ -2392,13 +2393,13 @@ mqtt:
       json_attributes_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur-maximal
       max: 85
       name: Solltemperatur Maximal
-      default_entity_id: heatpump_einstellungen_warmwasser_tapwater_solltemperatur_maximal
       state_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur-maximal/state
       unique_id: heatpump_einstellungen_warmwasser_tapwater_solltemperatur_maximal
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur-minimal/set
+      default_entity_id: number.heatpump_einstellungen_warmwasser_tapwater_solltemperatur_minimal
       device:
         identifiers:
           - law14itr
@@ -2408,13 +2409,13 @@ mqtt:
       json_attributes_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur-minimal
       min: 10
       name: Solltemperatur Minimal
-      default_entity_id: heatpump_einstellungen_warmwasser_tapwater_solltemperatur_minimal
       state_topic: heatpump/einstellungen-warmwasser/tapwater/solltemperatur-minimal/state
       unique_id: heatpump_einstellungen_warmwasser_tapwater_solltemperatur_minimal
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/cooling/hk1/solltemperatur-dynamische-kuehlung/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung
       device:
         identifiers:
           - law14itr
@@ -2425,13 +2426,13 @@ mqtt:
       max: 35
       min: 10
       name: Solltemperatur dynamische Kühlung
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/cooling/hk1/solltemperatur-dynamische-kuehlung/state
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/cooling/hk1/solltemperatur-dynamische-kuehlung-bei-15-c-at/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung_bei_15_c_at
       device:
         identifiers:
           - law14itr
@@ -2442,13 +2443,13 @@ mqtt:
       max: 35
       min: 10
       name: Solltemperatur dynamische Kühlung bei 15°C AT
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung_bei_15_c_at
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/cooling/hk1/solltemperatur-dynamische-kuehlung-bei-15-c-at/state
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung_bei_15_c_at
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/einstellungen-1-heiz-kuehlkreis/cooling/hk1/solltemperatur-dynamische-kuehlung-bei-35-c-at/set
+      default_entity_id: number.heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung_bei_35_c_at
       device:
         identifiers:
           - law14itr
@@ -2459,13 +2460,13 @@ mqtt:
       max: 35
       min: 10
       name: Solltemperatur dynamische Kühlung bei 35°C AT
-      default_entity_id: heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung_bei_35_c_at
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/cooling/hk1/solltemperatur-dynamische-kuehlung-bei-35-c-at/state
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_cooling_hk1_solltemperatur_dynamische_kuehlung_bei_35_c_at
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitfunktion/sonntag/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitfunktion_sonntag
       device:
         identifiers:
           - law14itr
@@ -2473,7 +2474,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitfunktion/sonntag
       name: Sonntag
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_sonntag
       options:
         - Ja
         - Nein
@@ -2484,6 +2484,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/sperre-extern/sperre-extern/set
+      default_entity_id: select.heatpump_sperre_extern_sperre_extern
       device:
         identifiers:
           - law14itr
@@ -2491,7 +2492,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/sperre-extern/sperre-extern
       name: Sperre Extern
-      default_entity_id: heatpump_sperre_extern_sperre_extern
       options:
         - Hardwareeingang
         - Sperre aktiv
@@ -2500,6 +2500,7 @@ mqtt:
       unique_id: heatpump_sperre_extern_sperre_extern
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_systemstatus_sperrmeldungen
       device:
         identifiers:
           - law14itr
@@ -2508,7 +2509,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/systemstatus/sperrmeldungen
       name: Sperrmeldungen
-      default_entity_id: heatpump_systemstatus_sperrmeldungen
       options:
         - 2.Wärmeerzeuger freigegeben
         - Aufwärmen
@@ -2542,6 +2542,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/start-minute-1/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_start_minute_1
       device:
         identifiers:
           - law14itr
@@ -2551,13 +2552,13 @@ mqtt:
       max: 59
       min: 0
       name: Start Minute 1
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_start_minute_1
       state_topic: heatpump/zeitprogramm/zeitfunktion/start-minute-1/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_start_minute_1
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/start-minute-2/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_start_minute_2
       device:
         identifiers:
           - law14itr
@@ -2567,13 +2568,13 @@ mqtt:
       max: 59
       min: 0
       name: Start Minute 2
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_start_minute_2
       state_topic: heatpump/zeitprogramm/zeitfunktion/start-minute-2/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_start_minute_2
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/start-stunde-1/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_start_stunde_1
       device:
         identifiers:
           - law14itr
@@ -2583,13 +2584,13 @@ mqtt:
       max: 23
       min: 0
       name: Start Stunde 1
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_start_stunde_1
       state_topic: heatpump/zeitprogramm/zeitfunktion/start-stunde-1/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_start_stunde_1
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/zeitfunktion/start-stunde-2/set
+      default_entity_id: number.heatpump_zeitprogramm_zeitfunktion_start_stunde_2
       device:
         identifiers:
           - law14itr
@@ -2599,12 +2600,12 @@ mqtt:
       max: 23
       min: 0
       name: Start Stunde 2
-      default_entity_id: heatpump_zeitprogramm_zeitfunktion_start_stunde_2
       state_topic: heatpump/zeitprogramm/zeitfunktion/start-stunde-2/state
       unique_id: heatpump_zeitprogramm_zeitfunktion_start_stunde_2
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_systemstatus_statusmeldungen
       device:
         identifiers:
           - law14itr
@@ -2613,7 +2614,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/systemstatus/statusmeldungen
       name: Statusmeldungen
-      default_entity_id: heatpump_systemstatus_statusmeldungen
       options:
         - Abtauen
         - Aus
@@ -2630,6 +2630,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/betriebsmodus/lueftung/fan/stufen/set
+      default_entity_id: number.heatpump_betriebsmodus_lueftung_fan_stufen
       device:
         identifiers:
           - law14itr
@@ -2639,13 +2640,13 @@ mqtt:
       max: 5
       min: 0
       name: Stufen
-      default_entity_id: heatpump_betriebsmodus_lueftung_fan_stufen
       state_topic: heatpump/betriebsmodus/lueftung/fan/stufen/state
       unique_id: heatpump_betriebsmodus_lueftung_fan_stufen
       unit_of_measurement:  
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitabgleich/stunde/set
+      default_entity_id: number.heatpump_zeitabgleich_stunde
       device:
         identifiers:
           - law14itr
@@ -2655,12 +2656,12 @@ mqtt:
       max: 23
       min: 0
       name: Stunde
-      default_entity_id: heatpump_zeitabgleich_stunde
       state_topic: heatpump/zeitabgleich/stunde/state
       unique_id: heatpump_zeitabgleich_stunde
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_systemstatus_stoermeldungen
       device:
         identifiers:
           - law14itr
@@ -2669,7 +2670,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/systemstatus/stoermeldungen
       name: Störmeldungen
-      default_entity_id: heatpump_systemstatus_stoermeldungen
       options:
         - '!Abtauen'
         - '!Aufwärmen'
@@ -2700,6 +2700,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitabgleich/tag/set
+      default_entity_id: number.heatpump_zeitabgleich_tag
       device:
         identifiers:
           - law14itr
@@ -2709,13 +2710,13 @@ mqtt:
       max: 31
       min: 1
       name: Tag
-      default_entity_id: heatpump_zeitabgleich_tag
       state_topic: heatpump/zeitabgleich/tag/state
       unique_id: heatpump_zeitabgleich_tag
       unit_of_measurement: day
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/warmwasser-thermische-desinfektion/tapwater/temperatur/set
+      default_entity_id: number.heatpump_zeitprogramm_warmwasser_thermische_desinfektion_tapwater_temperatur
       device:
         identifiers:
           - law14itr
@@ -2726,12 +2727,12 @@ mqtt:
       max: 85
       min: 60
       name: Temperatur
-      default_entity_id: heatpump_zeitprogramm_warmwasser_thermische_desinfektion_tapwater_temperatur
       state_topic: heatpump/zeitprogramm/warmwasser-thermische-desinfektion/tapwater/temperatur/state
       unique_id: heatpump_zeitprogramm_warmwasser_thermische_desinfektion_tapwater_temperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_hk2_r5_temperatur_2_heizkreis
       device:
         identifiers:
           - law14itr
@@ -2740,13 +2741,13 @@ mqtt:
       json_attributes_template: '{"device":"hk2","domain":"heating","part":"R5"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/hk2/r5/temperatur-2-heizkreis
       name: Temperatur 2.Heizkreis
-      default_entity_id: heatpump_betriebsdaten_heating_hk2_r5_temperatur_2_heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk2/r5/temperatur-2-heizkreis/state
       unique_id: heatpump_betriebsdaten_heating_hk2_r5_temperatur_2_heizkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_hk3_r13_temperatur_3_heizkreis
       device:
         identifiers:
           - law14itr
@@ -2755,13 +2756,13 @@ mqtt:
       json_attributes_template: '{"device":"hk3","domain":"heating","part":"R13"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/hk3/r13/temperatur-3-heizkreis
       name: Temperatur 3.Heizkreis
-      default_entity_id: heatpump_betriebsdaten_heating_hk3_r13_temperatur_3_heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk3/r13/temperatur-3-heizkreis/state
       unique_id: heatpump_betriebsdaten_heating_hk3_r13_temperatur_3_heizkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_r2_temperatur_ruecklauf
       device:
         identifiers:
           - law14itr
@@ -2770,13 +2771,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating","part":"R2"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/r2/temperatur-ruecklauf
       name: Temperatur Rücklauf
-      default_entity_id: heatpump_betriebsdaten_heating_r2_temperatur_ruecklauf
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/r2/temperatur-ruecklauf/state
       unique_id: heatpump_betriebsdaten_heating_r2_temperatur_ruecklauf
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_hk1_temperatur_ruecklaufsoll
       device:
         identifiers:
           - law14itr
@@ -2785,13 +2786,13 @@ mqtt:
       json_attributes_template: '{"device":"hk1","domain":"heating"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/hk1/temperatur-ruecklaufsoll
       name: Temperatur Rücklaufsoll
-      default_entity_id: heatpump_betriebsdaten_heating_hk1_temperatur_ruecklaufsoll
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk1/temperatur-ruecklaufsoll/state
       unique_id: heatpump_betriebsdaten_heating_hk1_temperatur_ruecklaufsoll
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_heating_r9_temperatur_vorlauf
       device:
         identifiers:
           - law14itr
@@ -2800,13 +2801,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating","part":"R9"}'
       json_attributes_topic: heatpump/betriebsdaten/heating/r9/temperatur-vorlauf
       name: Temperatur Vorlauf
-      default_entity_id: heatpump_betriebsdaten_heating_r9_temperatur_vorlauf
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/r9/temperatur-vorlauf/state
       unique_id: heatpump_betriebsdaten_heating_r9_temperatur_vorlauf
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_tapwater_r3_temperatur_warmwasser
       device:
         identifiers:
           - law14itr
@@ -2815,13 +2816,13 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater","part":"R3"}'
       json_attributes_topic: heatpump/betriebsdaten/tapwater/r3/temperatur-warmwasser
       name: Temperatur Warmwasser
-      default_entity_id: heatpump_betriebsdaten_tapwater_r3_temperatur_warmwasser
       state_class: measurement
       state_topic: heatpump/betriebsdaten/tapwater/r3/temperatur-warmwasser/state
       unique_id: heatpump_betriebsdaten_tapwater_r3_temperatur_warmwasser
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_tapwater_temperatur_warmwassersoll
       device:
         identifiers:
           - law14itr
@@ -2830,13 +2831,13 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater"}'
       json_attributes_topic: heatpump/betriebsdaten/tapwater/temperatur-warmwassersoll
       name: Temperatur Warmwassersoll
-      default_entity_id: heatpump_betriebsdaten_tapwater_temperatur_warmwassersoll
       state_class: measurement
       state_topic: heatpump/betriebsdaten/tapwater/temperatur-warmwassersoll/state
       unique_id: heatpump_betriebsdaten_tapwater_temperatur_warmwassersoll
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_r6_temperatur_waermequellenaustritt
       device:
         identifiers:
           - law14itr
@@ -2845,13 +2846,13 @@ mqtt:
       json_attributes_template: '{"part":"R6"}'
       json_attributes_topic: heatpump/betriebsdaten/r6/temperatur-waermequellenaustritt
       name: Temperatur Wärmequellenaustritt
-      default_entity_id: heatpump_betriebsdaten_r6_temperatur_waermequellenaustritt
       state_class: measurement
       state_topic: heatpump/betriebsdaten/r6/temperatur-waermequellenaustritt/state
       unique_id: heatpump_betriebsdaten_r6_temperatur_waermequellenaustritt
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_r24_temperatur_waermequelleneintritt
       device:
         identifiers:
           - law14itr
@@ -2860,13 +2861,13 @@ mqtt:
       json_attributes_template: '{"part":"R24"}'
       json_attributes_topic: heatpump/betriebsdaten/r24/temperatur-waermequelleneintritt
       name: Temperatur Wärmequelleneintritt
-      default_entity_id: heatpump_betriebsdaten_r24_temperatur_waermequelleneintritt
       state_class: measurement
       state_topic: heatpump/betriebsdaten/r24/temperatur-waermequelleneintritt/state
       unique_id: heatpump_betriebsdaten_r24_temperatur_waermequelleneintritt
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_umweltenergie_1_4
       device:
         identifiers:
           - law14itr
@@ -2875,13 +2876,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/waermemengen/umweltenergie-1-4
       name: Umweltenergie 1-4
-      default_entity_id: heatpump_waermemengen_umweltenergie_1_4
       state_class: total_increasing
       state_topic: heatpump/waermemengen/umweltenergie-1-4/state
       unique_id: heatpump_waermemengen_umweltenergie_1_4
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_umweltenergie_5_8
       device:
         identifiers:
           - law14itr
@@ -2890,13 +2891,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/waermemengen/umweltenergie-5-8
       name: Umweltenergie 5-8
-      default_entity_id: heatpump_waermemengen_umweltenergie_5_8
       state_class: total_increasing
       state_topic: heatpump/waermemengen/umweltenergie-5-8/state
       unique_id: heatpump_waermemengen_umweltenergie_5_8
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_umweltenergie_9_12
       device:
         identifiers:
           - law14itr
@@ -2905,13 +2906,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/waermemengen/umweltenergie-9-12
       name: Umweltenergie 9-12
-      default_entity_id: heatpump_waermemengen_umweltenergie_9_12
       state_class: total_increasing
       state_topic: heatpump/waermemengen/umweltenergie-9-12/state
       unique_id: heatpump_waermemengen_umweltenergie_9_12
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_verdichter_1
       device:
         identifiers:
           - law14itr
@@ -2920,13 +2921,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/laufzeiten/verdichter-1
       name: Verdichter 1
-      default_entity_id: heatpump_laufzeiten_verdichter_1
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/verdichter-1/state
       unique_id: heatpump_laufzeiten_verdichter_1
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_verdichter_2
       device:
         identifiers:
           - law14itr
@@ -2935,13 +2936,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/laufzeiten/verdichter-2
       name: Verdichter 2
-      default_entity_id: heatpump_laufzeiten_verdichter_2
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/verdichter-2/state
       unique_id: heatpump_laufzeiten_verdichter_2
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_passiv_kuehlen_cooling_r11_vorlauftemperatur
       device:
         identifiers:
           - law14itr
@@ -2950,7 +2951,6 @@ mqtt:
       json_attributes_template: '{"domain":"cooling","part":"R11"}'
       json_attributes_topic: heatpump/betriebsdaten/passiv-kuehlen/cooling/r11/vorlauftemperatur
       name: Vorlauftemperatur
-      default_entity_id: heatpump_betriebsdaten_passiv_kuehlen_cooling_r11_vorlauftemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/passiv-kuehlen/cooling/r11/vorlauftemperatur/state
       unique_id: heatpump_betriebsdaten_passiv_kuehlen_cooling_r11_vorlauftemperatur
@@ -2958,6 +2958,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/zeitprogramm/schwimmbad-vorrang/pool/vorrang/set
+      default_entity_id: number.heatpump_zeitprogramm_schwimmbad_vorrang_pool_vorrang
       device:
         identifiers:
           - law14itr
@@ -2968,12 +2969,12 @@ mqtt:
       max: 10
       min: 1
       name: Vorrang
-      default_entity_id: heatpump_zeitprogramm_schwimmbad_vorrang_pool_vorrang
       state_topic: heatpump/zeitprogramm/schwimmbad-vorrang/pool/vorrang/state
       unique_id: heatpump_zeitprogramm_schwimmbad_vorrang_pool_vorrang
       unit_of_measurement: h
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_tapwater_m18_warmwasserpumpe
       device:
         identifiers:
           - law14itr
@@ -2982,7 +2983,6 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater","part":"M18"}'
       json_attributes_topic: heatpump/laufzeiten/tapwater/m18/warmwasserpumpe
       name: Warmwasserpumpe
-      default_entity_id: heatpump_laufzeiten_tapwater_m18_warmwasserpumpe
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/tapwater/m18/warmwasserpumpe/state
       unique_id: heatpump_laufzeiten_tapwater_m18_warmwasserpumpe
@@ -2990,6 +2990,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitabgleich/wochentag/set
+      default_entity_id: select.heatpump_zeitabgleich_wochentag
       device:
         identifiers:
           - law14itr
@@ -2997,7 +2998,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitabgleich/wochentag
       name: Wochentag
-      default_entity_id: heatpump_zeitabgleich_wochentag
       options:
         - Dienstag
         - Donnerstag
@@ -3010,6 +3010,7 @@ mqtt:
       unique_id: heatpump_zeitabgleich_wochentag
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_heating_waermemenge_heizen_1_4
       device:
         identifiers:
           - law14itr
@@ -3018,13 +3019,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/waermemengen/heating/waermemenge-heizen-1-4
       name: Wärmemenge Heizen 1-4
-      default_entity_id: heatpump_waermemengen_heating_waermemenge_heizen_1_4
       state_class: total_increasing
       state_topic: heatpump/waermemengen/heating/waermemenge-heizen-1-4/state
       unique_id: heatpump_waermemengen_heating_waermemenge_heizen_1_4
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_heating_waermemenge_heizen_5_8
       device:
         identifiers:
           - law14itr
@@ -3033,13 +3034,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/waermemengen/heating/waermemenge-heizen-5-8
       name: Wärmemenge Heizen 5-8
-      default_entity_id: heatpump_waermemengen_heating_waermemenge_heizen_5_8
       state_class: total_increasing
       state_topic: heatpump/waermemengen/heating/waermemenge-heizen-5-8/state
       unique_id: heatpump_waermemengen_heating_waermemenge_heizen_5_8
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_heating_waermemenge_heizen_9_12
       device:
         identifiers:
           - law14itr
@@ -3048,13 +3049,13 @@ mqtt:
       json_attributes_template: '{"domain":"heating"}'
       json_attributes_topic: heatpump/waermemengen/heating/waermemenge-heizen-9-12
       name: Wärmemenge Heizen 9-12
-      default_entity_id: heatpump_waermemengen_heating_waermemenge_heizen_9_12
       state_class: total_increasing
       state_topic: heatpump/waermemengen/heating/waermemenge-heizen-9-12/state
       unique_id: heatpump_waermemengen_heating_waermemenge_heizen_9_12
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_pool_waermemenge_schwimmbad_1_4
       device:
         identifiers:
           - law14itr
@@ -3063,13 +3064,13 @@ mqtt:
       json_attributes_template: '{"domain":"pool"}'
       json_attributes_topic: heatpump/waermemengen/pool/waermemenge-schwimmbad-1-4
       name: Wärmemenge Schwimmbad 1-4
-      default_entity_id: heatpump_waermemengen_pool_waermemenge_schwimmbad_1_4
       state_class: total_increasing
       state_topic: heatpump/waermemengen/pool/waermemenge-schwimmbad-1-4/state
       unique_id: heatpump_waermemengen_pool_waermemenge_schwimmbad_1_4
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_pool_waermemenge_schwimmbad_5_8
       device:
         identifiers:
           - law14itr
@@ -3078,13 +3079,13 @@ mqtt:
       json_attributes_template: '{"domain":"pool"}'
       json_attributes_topic: heatpump/waermemengen/pool/waermemenge-schwimmbad-5-8
       name: Wärmemenge Schwimmbad 5-8
-      default_entity_id: heatpump_waermemengen_pool_waermemenge_schwimmbad_5_8
       state_class: total_increasing
       state_topic: heatpump/waermemengen/pool/waermemenge-schwimmbad-5-8/state
       unique_id: heatpump_waermemengen_pool_waermemenge_schwimmbad_5_8
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_pool_waermemenge_schwimmbad_9_12
       device:
         identifiers:
           - law14itr
@@ -3093,13 +3094,13 @@ mqtt:
       json_attributes_template: '{"domain":"pool"}'
       json_attributes_topic: heatpump/waermemengen/pool/waermemenge-schwimmbad-9-12
       name: Wärmemenge Schwimmbad 9-12
-      default_entity_id: heatpump_waermemengen_pool_waermemenge_schwimmbad_9_12
       state_class: total_increasing
       state_topic: heatpump/waermemengen/pool/waermemenge-schwimmbad-9-12/state
       unique_id: heatpump_waermemengen_pool_waermemenge_schwimmbad_9_12
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_tapwater_waermemenge_warmwasser_1_4
       device:
         identifiers:
           - law14itr
@@ -3108,13 +3109,13 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater"}'
       json_attributes_topic: heatpump/waermemengen/tapwater/waermemenge-warmwasser-1-4
       name: Wärmemenge Warmwasser 1-4
-      default_entity_id: heatpump_waermemengen_tapwater_waermemenge_warmwasser_1_4
       state_class: total_increasing
       state_topic: heatpump/waermemengen/tapwater/waermemenge-warmwasser-1-4/state
       unique_id: heatpump_waermemengen_tapwater_waermemenge_warmwasser_1_4
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_tapwater_waermemenge_warmwasser_5_8
       device:
         identifiers:
           - law14itr
@@ -3123,13 +3124,13 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater"}'
       json_attributes_topic: heatpump/waermemengen/tapwater/waermemenge-warmwasser-5-8
       name: Wärmemenge Warmwasser 5-8
-      default_entity_id: heatpump_waermemengen_tapwater_waermemenge_warmwasser_5_8
       state_class: total_increasing
       state_topic: heatpump/waermemengen/tapwater/waermemenge-warmwasser-5-8/state
       unique_id: heatpump_waermemengen_tapwater_waermemenge_warmwasser_5_8
       unit_of_measurement: kWh
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_waermemengen_tapwater_waermemenge_warmwasser_9_12
       device:
         identifiers:
           - law14itr
@@ -3138,7 +3139,6 @@ mqtt:
       json_attributes_template: '{"domain":"tapwater"}'
       json_attributes_topic: heatpump/waermemengen/tapwater/waermemenge-warmwasser-9-12
       name: Wärmemenge Warmwasser 9-12
-      default_entity_id: heatpump_waermemengen_tapwater_waermemenge_warmwasser_9_12
       state_class: total_increasing
       state_topic: heatpump/waermemengen/tapwater/waermemenge-warmwasser-9-12/state
       unique_id: heatpump_waermemengen_tapwater_waermemenge_warmwasser_9_12
@@ -3146,6 +3146,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - select:
       command_topic: heatpump/zeitprogramm/zeitprogramm/set
+      default_entity_id: select.heatpump_zeitprogramm_zeitprogramm
       device:
         identifiers:
           - law14itr
@@ -3153,7 +3154,6 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/zeitprogramm/zeitprogramm
       name: Zeitprogramm
-      default_entity_id: heatpump_zeitprogramm_zeitprogramm
       options:
         - 1.Heizkreis Absenkung
         - 1.Heizkreis Anhebung
@@ -3172,6 +3172,7 @@ mqtt:
       value_template: '{{ value_json.state }}'
   - number:
       command_topic: heatpump/betriebsmodus/lueftung/zeitwert-stosslueften/set
+      default_entity_id: number.heatpump_betriebsmodus_lueftung_zeitwert_stosslueften
       device:
         identifiers:
           - law14itr
@@ -3182,12 +3183,12 @@ mqtt:
       max: 90
       min: 15
       name: Zeitwert Stoßlüften
-      default_entity_id: heatpump_betriebsmodus_lueftung_zeitwert_stosslueften
       state_topic: heatpump/betriebsmodus/lueftung/zeitwert-stosslueften/state
       unique_id: heatpump_betriebsmodus_lueftung_zeitwert_stosslueften
       unit_of_measurement: min
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_betriebsdaten_lueftung_zulufttemperatur
       device:
         identifiers:
           - law14itr
@@ -3196,13 +3197,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/betriebsdaten/lueftung/zulufttemperatur
       name: Zulufttemperatur
-      default_entity_id: heatpump_betriebsdaten_lueftung_zulufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/zulufttemperatur/state
       unique_id: heatpump_betriebsdaten_lueftung_zulufttemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_zur_verfuegung_gestellte_waermeleistung
       device:
         identifiers:
           - law14itr
@@ -3211,13 +3212,13 @@ mqtt:
       json_attributes_template: '{}'
       json_attributes_topic: heatpump/energiemanagementsysteme/leistungen-und-ueberschuss/zur-verfuegung-gestellte-waermeleistung
       name: Zur Verfügung gestellte Wärmeleistung
-      default_entity_id: heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_zur_verfuegung_gestellte_waermeleistung
       state_class: measurement
       state_topic: heatpump/energiemanagementsysteme/leistungen-und-ueberschuss/zur-verfuegung-gestellte-waermeleistung/state
       unique_id: heatpump_energiemanagementsysteme_leistungen_und_ueberschuss_zur_verfuegung_gestellte_waermeleistung
       unit_of_measurement: W
       value_template: '{{ value_json.state }}'
   - sensor:
+      default_entity_id: sensor.heatpump_laufzeiten_m16_zusatzumwaelzpumpe
       device:
         identifiers:
           - law14itr
@@ -3226,7 +3227,6 @@ mqtt:
       json_attributes_template: '{"part":"M16"}'
       json_attributes_topic: heatpump/laufzeiten/m16/zusatzumwaelzpumpe
       name: Zusatzumwälzpumpe
-      default_entity_id: heatpump_laufzeiten_m16_zusatzumwaelzpumpe
       state_class: total_increasing
       state_topic: heatpump/laufzeiten/m16/zusatzumwaelzpumpe/state
       unique_id: heatpump_laufzeiten_m16_zusatzumwaelzpumpe
