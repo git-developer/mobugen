@@ -298,25 +298,31 @@ $ docker run --rm -v "$PWD:/opt/mobugen/data:ro" -e MQTT_TOPIC_PREFIX=heatpump -
 ```yaml
 mqtt:
   objects:
-    - state:
+    - network: network
+      slave: 1
+      state:
         name: state
-        register: network.1.51
+        register: 51
         register_type: coil
       topic: heatpump/ausgaenge/tapwater/flange/e9/flanschheizung
-    - state:
-        converter: expr.evaluate("R0 * 0.1", 1)
+    - network: network
+      slave: 1
+      state:
+        converter: expr.evaluate(expression="R0 * 10", precision=0)
         name: state
-        register: network.1.378
+        register: 378
       topic: heatpump/energiemanagementsysteme/leistungen-und-ueberschuss/aufgenommene-elektrische-leistung
-    - command:
-        converter: std.map('0:"Kein Heizkreis",2:"2.Heizkreis",3:"3.Heizkreis"')
-        name: set
-        register: network.1.290
-        register_type: holding
+    - commands:
+        - converter: std.map('0:"Kein Heizkreis",2:"2.Heizkreis",3:"3.Heizkreis"')
+          name: set
+          register: 290
+          register_type: holding
+      network: network
+      slave: 1
       state:
         converter: std.map('0:"Kein Heizkreis",2:"2.Heizkreis",3:"3.Heizkreis"')
         name: state
-        register: network.1.290
+        register: 290
       topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/auswahl-heizkreis
 ```
 ====
