@@ -93,6 +93,7 @@ def exprscale($operator; $operand):
 ##
 def exprconverter($direction):
   .scale as $scale
+  | core::precision as $precision
   | .data_type
   | capture("^(?<type>(u?int|flt)(?<bits>16|32)(bs)?)(?<low>l)?$")
   | core::wrap(.low | length > 0 // null; "low_first")
@@ -101,8 +102,8 @@ def exprconverter($direction):
         expression: if .type == "uint16" then "R0"
                     else .type + ({"32": "R0, R1"}[.bits] // "R0" | "(\(.))")
                     end | exprscale("*"; $scale),
-        precision: $scale | tostring | split(".") | .[1] | length
-      },
+      }
+      + ($precision | core::wrap(.; "precision")),
       "to-modbus": {
         expression: "M0" | exprscale("/"; $scale),
         write_as: .type
@@ -242,10 +243,10 @@ def mqttobjects($version; $enumlist):
       ) as $command
 
     | { topic: mqtt::topic }
-    + if $access | contains("r") then { state: $state } else {} end
-    + if $access | contains("w") then { commands: [ $command ] } else {} end
+    + if $access | contains("r") then { state: $state } else null end
+    + if $access | contains("w") then { commands: [ $command ] } else null end
     + { network: $network, slave: $slave_address }
-    + if $retain != null then { retain: $retain | test("true") } else {} end
+    + if $retain != null then { retain: $retain | test("true") } else null end
     + core::wrap(.refresh | select(length > 0); "refresh")
   ] | { mqtt: { objects: . } }
 ;

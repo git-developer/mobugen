@@ -16,3 +16,16 @@ module { "name": "core" };
 def wrap(filter; $name):
   ({ ($name): (try filter | select(. != null)) }) // null
 ;
+
+##
+# Determines the precision (number of decimal places) for a register.
+#
+# Input:  A register definition
+# Output: The precision of the register; taken from `.precision` if available,
+#         derived from `.scale` if has decimal places, `null` otherwise
+##
+def precision:
+  if .precision != "" then try (.precision | tonumber)
+  else .scale | tostring | split(".") | .[1] | length | select(. != 0)
+  end // null
+;

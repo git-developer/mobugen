@@ -1228,6 +1228,7 @@ mqtt:
       name: Ablufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/ablufttemperatur/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_lueftung_ablufttemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -1343,6 +1344,7 @@ mqtt:
       name: Außenlufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/aussenlufttemperatur/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_lueftung_aussenlufttemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -1358,6 +1360,7 @@ mqtt:
       name: Außentemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/r1/aussentemperatur/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_r1_aussentemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -1572,6 +1575,7 @@ mqtt:
       name: Fortlufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/fortlufttemperatur/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_lueftung_fortlufttemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -1674,6 +1678,7 @@ mqtt:
       name: Hysterese
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/hysterese/state
       step: 0.1
+      suggested_display_precision: 1
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_hysterese
       unit_of_measurement: K
       value_template: '{{ value_json.state }}'
@@ -1739,6 +1744,7 @@ mqtt:
       name: Kollektorfühler
       state_class: measurement
       state_topic: heatpump/betriebsdaten/solar/r23/kollektorfuehler/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_solar_r23_kollektorfuehler
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -1757,6 +1763,7 @@ mqtt:
       name: Kühlung Raumsolltemperatur
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/cooling/kuehlung-raumsolltemperatur/state
       step: 0.5
+      suggested_display_precision: 1
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_cooling_kuehlung_raumsolltemperatur
       value_template: '{{ value_json.state }}'
   - number:
@@ -1807,6 +1814,7 @@ mqtt:
       name: Mischer Hysterese
       state_topic: heatpump/einstellungen-2-waermeerzeuger/external-heater/mischer-hysterese/state
       step: 0.1
+      suggested_display_precision: 1
       unique_id: heatpump_einstellungen_2_waermeerzeuger_external_heater_mischer_hysterese
       unit_of_measurement: K
       value_template: '{{ value_json.state }}'
@@ -1825,6 +1833,7 @@ mqtt:
       name: Mischerhysterese
       state_topic: heatpump/einstellungen-2-3-heiz-kuehlkreis/heating/mischerhysterese/state
       step: 0.1
+      suggested_display_precision: 1
       unique_id: heatpump_einstellungen_2_3_heiz_kuehlkreis_heating_mischerhysterese
       unit_of_measurement: K
       value_template: '{{ value_json.state }}'
@@ -2006,6 +2015,7 @@ mqtt:
       name: Raumfeuchte 1 / RT-RTH Econ
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumfeuchte-1-rt-rth-econ/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_raumfeuchte_1_rt_rth_econ
       unit_of_measurement: '%'
       value_template: '{{ value_json.state }}'
@@ -2021,6 +2031,7 @@ mqtt:
       name: Raumfeuchte 2
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumfeuchte-2/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_raumfeuchte_2
       unit_of_measurement: '%'
       value_template: '{{ value_json.state }}'
@@ -2039,6 +2050,7 @@ mqtt:
       name: Raumfeuchte 50-79 BMS
       state_topic: heatpump/raumtemperaturregelung/heating/raumfeuchte-50-79-bms/state
       step: 0.1
+      suggested_display_precision: 1
       unique_id: heatpump_raumtemperaturregelung_heating_raumfeuchte_50_79_bms
       unit_of_measurement: '%'
       value_template: '{{ value_json.state }}'
@@ -2074,6 +2086,7 @@ mqtt:
       name: Raumsolltemperatur 50-79 BMS
       state_topic: heatpump/raumtemperaturregelung/heating/raumsolltemperatur-50-79-bms/state
       step: 0.1
+      suggested_display_precision: 1
       unique_id: heatpump_raumtemperaturregelung_heating_raumsolltemperatur_50_79_bms
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2092,6 +2105,7 @@ mqtt:
       name: Raumtemperatur
       state_topic: heatpump/einstellungen-1-heiz-kuehlkreis/heating/hk1/raumtemperatur/state
       step: 0.1
+      suggested_display_precision: 1
       unique_id: heatpump_einstellungen_1_heiz_kuehlkreis_heating_hk1_raumtemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2107,6 +2121,7 @@ mqtt:
       name: Raumtemperatur 1 / RT-RTH Econ
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumtemperatur-1-rt-rth-econ/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_raumtemperatur_1_rt_rth_econ
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2122,6 +2137,7 @@ mqtt:
       name: Raumtemperatur 2
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/raumtemperatur-2/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_raumtemperatur_2
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2140,6 +2156,7 @@ mqtt:
       name: Raumtemperatur 50-79 BMS
       state_topic: heatpump/raumtemperaturregelung/heating/raumtemperatur-50-79-bms/state
       step: 0.1
+      suggested_display_precision: 1
       unique_id: heatpump_raumtemperaturregelung_heating_raumtemperatur_50_79_bms
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2155,6 +2172,7 @@ mqtt:
       name: Rücklauftemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/passiv-kuehlen/cooling/r4/ruecklauftemperatur/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_passiv_kuehlen_cooling_r4_ruecklauftemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2170,6 +2188,7 @@ mqtt:
       name: Rücklauftemperatur gemäß Primärkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/passiv-aktiv-kuehlen/cooling/r24/ruecklauftemperatur-gemaess-primaerkreis/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_passiv_aktiv_kuehlen_cooling_r24_ruecklauftemperatur_gemaess_primaerkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2316,6 +2335,7 @@ mqtt:
       name: Solarspeicher
       state_class: measurement
       state_topic: heatpump/betriebsdaten/solar/r22/solarspeicher/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_solar_r22_solarspeicher
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2363,6 +2383,7 @@ mqtt:
       name: Solltemperatur 2.Heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk2/solltemperatur-2-heizkreis/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_hk2_solltemperatur_2_heizkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2378,6 +2399,7 @@ mqtt:
       name: Solltemperatur 3.Heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk3/solltemperatur-3-heizkreis/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_hk3_solltemperatur_3_heizkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2743,6 +2765,7 @@ mqtt:
       name: Temperatur 2.Heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk2/r5/temperatur-2-heizkreis/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_hk2_r5_temperatur_2_heizkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2758,6 +2781,7 @@ mqtt:
       name: Temperatur 3.Heizkreis
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk3/r13/temperatur-3-heizkreis/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_hk3_r13_temperatur_3_heizkreis
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2773,6 +2797,7 @@ mqtt:
       name: Temperatur Rücklauf
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/r2/temperatur-ruecklauf/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_r2_temperatur_ruecklauf
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2788,6 +2813,7 @@ mqtt:
       name: Temperatur Rücklaufsoll
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/hk1/temperatur-ruecklaufsoll/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_hk1_temperatur_ruecklaufsoll
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2803,6 +2829,7 @@ mqtt:
       name: Temperatur Vorlauf
       state_class: measurement
       state_topic: heatpump/betriebsdaten/heating/r9/temperatur-vorlauf/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_heating_r9_temperatur_vorlauf
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2818,6 +2845,7 @@ mqtt:
       name: Temperatur Warmwasser
       state_class: measurement
       state_topic: heatpump/betriebsdaten/tapwater/r3/temperatur-warmwasser/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_tapwater_r3_temperatur_warmwasser
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2833,6 +2861,7 @@ mqtt:
       name: Temperatur Warmwassersoll
       state_class: measurement
       state_topic: heatpump/betriebsdaten/tapwater/temperatur-warmwassersoll/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_tapwater_temperatur_warmwassersoll
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2848,6 +2877,7 @@ mqtt:
       name: Temperatur Wärmequellenaustritt
       state_class: measurement
       state_topic: heatpump/betriebsdaten/r6/temperatur-waermequellenaustritt/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_r6_temperatur_waermequellenaustritt
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2863,6 +2893,7 @@ mqtt:
       name: Temperatur Wärmequelleneintritt
       state_class: measurement
       state_topic: heatpump/betriebsdaten/r24/temperatur-waermequelleneintritt/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_r24_temperatur_waermequelleneintritt
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -2953,6 +2984,7 @@ mqtt:
       name: Vorlauftemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/passiv-kuehlen/cooling/r11/vorlauftemperatur/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_passiv_kuehlen_cooling_r11_vorlauftemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
@@ -3199,6 +3231,7 @@ mqtt:
       name: Zulufttemperatur
       state_class: measurement
       state_topic: heatpump/betriebsdaten/lueftung/zulufttemperatur/state
+      suggested_display_precision: 1
       unique_id: heatpump_betriebsdaten_lueftung_zulufttemperatur
       unit_of_measurement: °C
       value_template: '{{ value_json.state }}'
