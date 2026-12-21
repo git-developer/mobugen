@@ -16,14 +16,18 @@ log() {
 }
 
 main() {
+  for arg in "$@"; do
+    case "${arg}" in
+      -h|--help)
+        name=$(basename "${0}")
+        log "Syntax:  ${name} [version] [registers.csv] [enums.csv]"
+        log "Example: ${name} M3.13"
+        return 0
+      ;;
+    esac
+  done
 
-  if [ "$#" -lt 1 ]; then
-    log "Syntax:  ${0} <version> [registers.csv] [enums.csv]"
-    log "Example: ${0} M3.13"
-    return 1
-  fi
-
-  version="${1}"
+  version="${1-}"
   registers="${2:-registers.csv}"
   enums="${3-enums.csv}"
 
