@@ -95,7 +95,7 @@ def exprconverter($direction):
   .scale as $scale
   | core::precision as $precision
   | .data_type
-  | capture("^(?<type>(u?int|flt)(?<bits>16|32)(bs)?)(?<low>l)?$")
+  | capture("^(?<type>(u?int|flt|bcd)(?<bits>16|32)(bs)?)(?<low>l)?$")
   | core::wrap(.low | length > 0 // null; "low_first")
   + {
       "from-modbus": {

@@ -166,6 +166,10 @@ _<length>_
 | Float +
 `bs`: bytes are swapped +
 `l`: first modbus register holds lower byte
+|`bcd16` +
+`bcd16bs` +
+| Unsigned 16-bit binary-coded decimal +
+`bs`: bytes are swapped
 
 |===
 
