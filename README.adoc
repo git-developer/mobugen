@@ -124,18 +124,25 @@ Remarks:
 
 ===== Conversions
 
+`data_type` describes how logical values are encoded as physical bytes (low level). `conversion` is applied on top (high level).
+
 [cols="2,3"]
 |===
 | `conversion` value | Interpretation
 
 |`enum` +
-`enum:`
-_<custom&nbsp;name>_
-| Values are taken from the enumeration definitions. By default, the enum name is derived from the register name. A custom enum name may be set using the syntax `enum:custom_name`.
+`enum:`&ZeroWidthSpace;__<custom name>__
+| Values are taken from the enumeration definitions. By default, the enum name is derived from the register name. A custom enum name may be set using the syntax `enum:some_custom_name`.
 
 |`string:`
 _<length>_
 | C-style string in UTF-8 (or ASCII) encoding. _<length>_ is the character count, not register count.
+
+|===
+
+[cols="2,3"]
+|===
+| `data_type` value | Interpretation
 
 |`uint16` +
 `uint16bs` +
@@ -173,7 +180,7 @@ _<length>_
 
 |===
 
-See https://github.com/BlackZork/mqmgateway/#standard-converters[Standard converters] for details.
+See https://github.com/BlackZork/mqmgateway/#exprtk-converter[ExprTk converters] for details.
 
 ==== Enumerations
 [%header,format=csv]
