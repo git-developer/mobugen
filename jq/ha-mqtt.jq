@@ -57,11 +57,13 @@ def domain:
     elif $access == "rw" then "switch"
     else null
     end
+  elif $type == "input" then "sensor"
   elif $type == "holding" then
     if $access == "r"     then "sensor"
     elif .class == "text" then "text"
     elif $access == "w"   then "notify"
     elif $access == "rw"  then
+      # prefer number over enum for numeric controls
       if .scale == "" and .offset == "" and .conversion != ""
       then "select"
       else "number"
